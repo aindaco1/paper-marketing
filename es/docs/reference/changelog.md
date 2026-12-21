@@ -2,7 +2,7 @@
 title: Historial de cambios
 description: Historial de cambios de Paper, la app gratuita y de código abierto para macOS.
 lang: es
-source_commit: d20a6dfa0c6f9195eb544b21826eacbd0b3bcf58
+source_commit: 6f330d2ef4e60cd4a6a39508621d6dfc22bb68b0
 generated: true
 parent: Referencia
 nav_order: 1
@@ -10,6 +10,12 @@ nav_order: 1
 <a id="changelog"></a>
 
 # Historial de cambios
+
+## [1.0.4](https://github.com/aindaco1/paper/blob/6f330d2ef4e60cd4a6a39508621d6dfc22bb68b0/docs/releases/1.0.4.md) - 2026-12-21
+
+- Se añaden la [guía de uso](/es/guide/), la guía de [recetas y copias de seguridad](/es/docs/development/recipes/) y la de [arquitectura de la app](/es/docs/development/architecture/).
+- Las pruebas nativas ahora reconocen Mission Control en macOS 27.3.
+- Las herramientas de validación y empaquetado se actualizan a Dust Wave Platform 0.72.0. La integración continua usa Node 24.22.1. La textura en pantalla, los ajustes, el formato de la biblioteca y el funcionamiento del actualizador siguen igual.
 
 ## 1.0.3 - 2026-09-25
 
@@ -33,7 +39,7 @@ nav_order: 1
 
 ## 0.4.2 - 2026-09-25
 
-- Actualiza el paquete de escritorio compartido a la versión 0.2.0 mediante la dependencia fijada de Dust Wave Platform. Se mantienen el consentimiento para las actualizaciones y el comportamiento de diagnóstico propio de Paper. Consulta el [registro de migración](https://github.com/aindaco1/paper/blob/d20a6dfa0c6f9195eb544b21826eacbd0b3bcf58/docs/SHARED_DESKTOP_MIGRATION.md).
+- Actualiza el paquete de escritorio compartido a la versión 0.2.0 mediante la dependencia fijada de Dust Wave Platform. Se mantienen el consentimiento para las actualizaciones y el comportamiento de diagnóstico propio de Paper. Consulta el [registro de migración](https://github.com/aindaco1/paper/blob/6f330d2ef4e60cd4a6a39508621d6dfc22bb68b0/docs/SHARED_DESKTOP_MIGRATION.md).
 
 ## 0.4.1
 
@@ -56,4 +62,4 @@ Modo de apps seleccionadas, aspectos automáticos de día y noche, ajustes de in
 
 ## Material de origen
 
-Esta página sigue el código de Paper en [`d20a6df`](https://github.com/aindaco1/paper/tree/d20a6dfa0c6f9195eb544b21826eacbd0b3bcf58). Su contenido técnico se mantiene en [CHANGELOG.md](https://github.com/aindaco1/paper/blob/d20a6dfa0c6f9195eb544b21826eacbd0b3bcf58/CHANGELOG.md). Los detalles sobre los servicios de este sitio web se mantienen aquí.
+Esta página sigue el código de Paper en [`6f330d2`](https://github.com/aindaco1/paper/tree/6f330d2ef4e60cd4a6a39508621d6dfc22bb68b0). Su contenido técnico se mantiene en [CHANGELOG.md](https://github.com/aindaco1/paper/blob/6f330d2ef4e60cd4a6a39508621d6dfc22bb68b0/CHANGELOG.md). Los detalles sobre los servicios de este sitio web se mantienen aquí.

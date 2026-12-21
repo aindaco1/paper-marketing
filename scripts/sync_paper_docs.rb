@@ -13,7 +13,7 @@ module SyncPaperDocs
   module_function
 
   def released_version(markdown)
-    match = markdown.match(/^##\s+\[?(\d+\.\d+\.\d+)\]?\s+-\s+(\d{4}-\d{2}-\d{2})\s*$/)
+    match = markdown.match(/^##\s+\[?(\d+\.\d+\.\d+)\]?(?:\([^)\s]+\))?\s+-\s+(\d{4}-\d{2}-\d{2})\s*$/)
     raise 'No dated release found in CHANGELOG.md' unless match
     [match[1], match[2]]
   end
@@ -127,7 +127,7 @@ module SyncPaperDocs
 
       ## Source and release
 
-      The downloadable app is **Paper #{version}**. These docs follow source commit [`#{commit[0,7]}`](https://github.com/aindaco1/paper/tree/#{commit}), including documentation and build-tooling changes after that release. A source change is not automatically a shipped app feature. See the [source map](/docs/reference/source-map/) and [changelog](/docs/reference/changelog/).
+      The downloadable app is **Paper #{version}**. These docs follow source commit [`#{commit[0,7]}`](https://github.com/aindaco1/paper/tree/#{commit}). See the [source map](/docs/reference/source-map/) and [changelog](/docs/reference/changelog/).
     MD
     rows = source_hashes.map { |path, hash| "| [#{path}](#{base}#{path}) | `#{hash[0,12]}` |" }.join("\n")
     output['docs/reference/source-map.md'] = page({'title'=>'Source map','lang'=>'en','description'=>'The exact Paper sources behind the public documentation.','parent'=>'Reference','nav_order'=>3,'generated'=>true}, <<~MD)

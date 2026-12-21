@@ -108,6 +108,7 @@
     "support_body": "Si te apetece apoyar a Dust Wave, gracias. Las aportaciones son opcionales. Todo el mundo recibe la misma app gratuita.",
     "bottom_title": "Venga. Vamos a ponerle un poco de papel.",
     "release_summaries": {
+      "v1.0.4": "Las nuevas guías explican cómo guardar un aspecto, importar una textura y averiguar por qué Paper está en pausa.",
       "v1.0.3": "La textura sigue visible al mostrar el Dock o usar Command-Tab. Se oculta durante Mission Control y vuelve al salir."
     }
   },
