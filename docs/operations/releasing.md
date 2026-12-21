@@ -3,7 +3,7 @@ title: Releases and updates
 description: Releases and updates for Paper, the free and open-source macOS paper-texture
   app.
 lang: en
-source_commit: d20a6dfa0c6f9195eb544b21826eacbd0b3bcf58
+source_commit: 6f330d2ef4e60cd4a6a39508621d6dfc22bb68b0
 generated: true
 parent: Operations
 nav_order: 2
@@ -36,4 +36,4 @@ Delete a branch only after proving it is merged, has no open PR and is not used 
 
 ## Source material
 
-This page follows Paper source at [`d20a6df`](https://github.com/aindaco1/paper/tree/d20a6dfa0c6f9195eb544b21826eacbd0b3bcf58). [docs/releasing.md](https://github.com/aindaco1/paper/blob/d20a6dfa0c6f9195eb544b21826eacbd0b3bcf58/docs/releasing.md) is its maintained source. Website service details, where present, are maintained here.
+This page follows Paper source at [`6f330d2`](https://github.com/aindaco1/paper/tree/6f330d2ef4e60cd4a6a39508621d6dfc22bb68b0). [docs/releasing.md](https://github.com/aindaco1/paper/blob/6f330d2ef4e60cd4a6a39508621d6dfc22bb68b0/docs/releasing.md) is its maintained source. Website service details, where present, are maintained here.

@@ -2,7 +2,7 @@
 title: Ayuda
 description: Ayuda de Paper, la app gratuita y de código abierto para macOS.
 lang: es
-source_commit: d20a6dfa0c6f9195eb544b21826eacbd0b3bcf58
+source_commit: 6f330d2ef4e60cd4a6a39508621d6dfc22bb68b0
 generated: true
 layout: page
 permalink: /es/help/
@@ -16,7 +16,7 @@ Busca primero en los [issues existentes](https://github.com/aindaco1/paper/issue
 
 Abre **Help & diagnostics…** desde Settings o la barra de menús. Revisa el JSON, guárdalo localmente o elige enviarlo al repositorio público. Los informes equivalentes se agrupan en un mismo issue. El enlace al resultado aparece cuando se confirma la entrega. Si falla el envío, reintenta con la misma vista previa; Refresh crea un identificador nuevo. Puedes importar un archivo `.ips` de Paper para obtener un resumen del fallo. No se suben los registros originales ni el informe completo.
 
-Para problemas de seguridad, usa el [canal privado](https://github.com/aindaco1/paper/blob/d20a6dfa0c6f9195eb544b21826eacbd0b3bcf58/SECURITY.md), no el botón de informe público.
+Para problemas de seguridad, usa el [canal privado](https://github.com/aindaco1/paper/blob/6f330d2ef4e60cd4a6a39508621d6dfc22bb68b0/SECURITY.md), no el botón de informe público.
 
 <a id="presentations-capture-and-protected-dialogs"></a>
 
@@ -32,4 +32,4 @@ Las capturas de ventanas, las capturas de pantalla completa y las apps para comp
 
 ## Material de origen
 
-Esta página sigue el código de Paper en [`d20a6df`](https://github.com/aindaco1/paper/tree/d20a6dfa0c6f9195eb544b21826eacbd0b3bcf58). Su contenido técnico se mantiene en [docs/support.md](https://github.com/aindaco1/paper/blob/d20a6dfa0c6f9195eb544b21826eacbd0b3bcf58/docs/support.md). Los detalles sobre los servicios de este sitio web se mantienen aquí.
+Esta página sigue el código de Paper en [`6f330d2`](https://github.com/aindaco1/paper/tree/6f330d2ef4e60cd4a6a39508621d6dfc22bb68b0). Su contenido técnico se mantiene en [docs/support.md](https://github.com/aindaco1/paper/blob/6f330d2ef4e60cd4a6a39508621d6dfc22bb68b0/docs/support.md). Los detalles sobre los servicios de este sitio web se mantienen aquí.

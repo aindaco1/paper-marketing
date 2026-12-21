@@ -1,13 +1,13 @@
 {
-  "source_commit": "d20a6dfa0c6f9195eb544b21826eacbd0b3bcf58",
+  "source_commit": "6f330d2ef4e60cd4a6a39508621d6dfc22bb68b0",
   "files": {
     ".github/workflows/ci.yml": "14f5065742d01ffc393085e1a00d14c69c48a32ae2b544c5ce4e6185e8dd87de",
     "CONTRIBUTING.md": "fb9b816d59a8b41a4a84113957f1094724852906c88446ac52ac24b9acc0e03c",
     "docs/architecture.md": "e17c775db3f8924302f229c3da884e656866ea090b71a2b887cd9f0da123c520",
     "docs/recipes.md": "7e1d44897a3a8acd38acfe84a0396d13be0153dc67ddb711550cec8f654c75b3",
-    "docs/testing.md": "d925820413117ec60f67560d957764c0e4e90f219eef85fde30b217a32a48826",
+    "docs/testing.md": "0c787e64f592c8a41d2da21578015b78dd65d7199dcb8fe0b823be2437211cc1",
     "docs/releasing.md": "02df26fce8e05347659ab60ab682acc84c961a95e10c7ad7125dcfd9d58790fe",
-    "CHANGELOG.md": "6299a6979465f71178a7677b7ade0d02df0567c6006d3416619a59e41b13d36c",
+    "CHANGELOG.md": "6210419287f5a6bb22c03be8f3c77eccf3127ff785c1a686f17a314192421ed8",
     "docs/user-guide.md": "49054870bae7f3b0a2f7f14fc766d07552c5e3f340f29dbd996f281a795f7d36",
     "docs/support.md": "d2079e1e7b6fae067cb92d2d241492923f21fe5018cd1b126abe835f350a9f86",
     "docs/privacy.md": "a24a7a054ab4637773fa8d8bb9394fe27dc578649003e195d7d8bdbce21917c5"

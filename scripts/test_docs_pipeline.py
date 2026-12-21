@@ -26,6 +26,8 @@ class ImportContract(unittest.TestCase):
         text='## Unreleased\nfuture\n## 1.0.3 - 2026-09-25\ncurrent\n## [1.0.1] - 2026-09-25\nold'
         self.assertEqual(json.loads(ruby('puts JSON.generate(SyncPaperDocs.released_version(ARGV[0]))',text)),['1.0.3','2026-09-25'])
         self.assertEqual(json.loads(ruby('puts JSON.generate(SyncPaperDocs.released_version(ARGV[0]))','## [2.0.0] - 2026-10-01')),['2.0.0','2026-10-01'])
+        linked='## [1.0.4](docs/releases/1.0.4.md) - 2026-12-21\n'+text
+        self.assertEqual(json.loads(ruby('puts JSON.generate(SyncPaperDocs.released_version(ARGV[0]))',linked)),['1.0.4','2026-12-21'])
     def test_relative_links_use_local_routes_or_pinned_sources(self):
         value=ruby('puts SyncPaperDocs.rewrite_links(ARGV[0], "docs/a.md", {"docs/b.md"=>{url:"/docs/b/",partial:false}}, "https://source/commit/")','[B](b.md#anchor) [code](../Sources/Paper.swift) [external](https://example.org/)')
         self.assertIn('[B](/docs/b/#anchor)',value)
