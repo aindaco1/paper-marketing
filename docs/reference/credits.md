@@ -13,11 +13,11 @@ Paper is free and open source, and it always will be. A big part of making it po
 
 ## Deckle
 
-[Deckle and its contributors](https://github.com/YellowFoxH4XOR/deckle) built the texture renderer and paper catalog used by Paper. Paper retains `TextureRenderer.swift` and `TexturePreset.swift` unchanged at revision [`cb4eb09dc117bb046c3ca83b782c5a9ed53dfd91`](https://github.com/YellowFoxH4XOR/deckle/tree/cb4eb09dc117bb046c3ca83b782c5a9ed53dfd91). Its `CustomPaper.swift` is the model/conversion portion extracted from Deckle's `PaperMill.swift`. Overlay drawing follows Deckle's tiled-layer approach.
+[Deckle and its contributors](https://github.com/Kelvanic/deckle) built the texture renderer and paper catalog used by Paper. Paper retains `TextureRenderer.swift` and `TexturePreset.swift` unchanged at revision [`ae6822d79dce694d368133f02bb862ad91b1d5f2`](https://github.com/Kelvanic/deckle/tree/ae6822d79dce694d368133f02bb862ad91b1d5f2). Its `CustomPaper.swift` is the model/conversion portion extracted from Deckle's `PaperMill.swift`. Overlay drawing follows Deckle's tiled-layer approach.
 
 All 26 built-in textures come from that pinned catalog. The samples on this website are exported from that same renderer. This is code reuse, not just visual inspiration. Thank you to everyone who made it available.
 
-Copyright (c) 2026 Deckle contributors. [Read the complete MIT license](/assets/licenses/Deckle-MIT.txt). Exact file hashes and source paths live in [Paper's vendor manifest](https://github.com/aindaco1/paper/blob/689f49e3ff9289c180d92f18c489352a897053e8/docs/vendor-sources.json).
+Copyright (c) 2026 Deckle contributors. [Read the complete MIT license](/assets/licenses/Deckle-MIT.txt). Exact file hashes and source paths live in [Paper's vendor manifest](https://github.com/aindaco1/paper/blob/51ff2295b5da2f5411941c8a45c215daa5692643/docs/vendor-sources.json).
 
 Paper is an independent application; upstream credit does not imply endorsement.
 
@@ -28,7 +28,7 @@ Paper is an independent application; upstream credit does not imply endorsement.
 - [Sparkle](https://sparkle-project.org/) supplies signed application updates; its license ships with Paper.
 - OwlSwitch-derived display fixtures are separate GPL-3.0 development/test tooling. They are not shipped inside Paper.app.
 
-[Paper's complete third-party notices](https://github.com/aindaco1/paper/blob/689f49e3ff9289c180d92f18c489352a897053e8/THIRD_PARTY_NOTICES.md) retain dependency licenses and provenance.
+[Paper's complete third-party notices](https://github.com/aindaco1/paper/blob/51ff2295b5da2f5411941c8a45c215daa5692643/THIRD_PARTY_NOTICES.md) retain dependency licenses and provenance.
 
 ## This website
 

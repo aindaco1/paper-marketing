@@ -2,7 +2,7 @@
 title: Versiones y actualizaciones
 description: Versiones y actualizaciones de Paper, la app gratuita y de código abierto para macOS.
 lang: es
-source_commit: 689f49e3ff9289c180d92f18c489352a897053e8
+source_commit: 51ff2295b5da2f5411941c8a45c215daa5692643
 generated: true
 parent: Operaciones
 nav_order: 2
@@ -42,4 +42,4 @@ Borra una rama solo después de comprobar que está fusionada, no tiene un PR ab
 
 ## Material de origen
 
-Esta página sigue el código de Paper en [`689f49e`](https://github.com/aindaco1/paper/tree/689f49e3ff9289c180d92f18c489352a897053e8). Su contenido técnico se mantiene en [docs/releasing.md](https://github.com/aindaco1/paper/blob/689f49e3ff9289c180d92f18c489352a897053e8/docs/releasing.md). Los detalles sobre los servicios de este sitio web se mantienen aquí.
+Esta página sigue el código de Paper en [`51ff229`](https://github.com/aindaco1/paper/tree/51ff2295b5da2f5411941c8a45c215daa5692643). Su contenido técnico se mantiene en [docs/releasing.md](https://github.com/aindaco1/paper/blob/51ff2295b5da2f5411941c8a45c215daa5692643/docs/releasing.md). Los detalles sobre los servicios de este sitio web se mantienen aquí.

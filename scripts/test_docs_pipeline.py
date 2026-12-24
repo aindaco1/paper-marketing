@@ -43,7 +43,7 @@ class ImportContract(unittest.TestCase):
         value=spanish.preserve_heading_links('# Import recipes\n\n## Next steps\n','# Importar recetas\n\n## Próximos pasos\n')
         self.assertIn('id="import-recipes"',value);self.assertIn('id="next-steps"',value)
     def test_code_and_urls_survive_protection(self):
-        text='Run `swift test` in Paper; see [Deckle](https://github.com/YellowFoxH4XOR/deckle).'
+        text='Run `swift test` in Paper; see [Deckle](https://github.com/Kelvanic/deckle).'
         protected,tokens=spanish.protect_text(text)
         self.assertEqual(spanish.restore_text(protected,tokens),text)
     def test_localized_links_do_not_change_assets(self):

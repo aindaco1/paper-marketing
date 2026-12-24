@@ -3,7 +3,7 @@ title: Architecture
 description: Architecture for Paper, the free and open-source macOS paper-texture
   app.
 lang: en
-source_commit: 689f49e3ff9289c180d92f18c489352a897053e8
+source_commit: 51ff2295b5da2f5411941c8a45c215daa5692643
 generated: true
 parent: Development
 nav_order: 2
@@ -41,11 +41,15 @@ Paths without a directory in the table are under `Sources/Paper/`.
 
 ## Rendering and provenance
 
-Paper retains Deckle's pinned `TexturePreset.swift` and `TextureRenderer.swift` unchanged. `CustomPaper.swift` contains the model and conversion portion extracted from Deckle's `PaperMill.swift`. The renderer produces reusable tiles rather than a screen-sized image on every refresh. It supports legacy, spectral and spectral-plus recipe engines and bounded caches.
+Paper retains Deckle's pinned `TexturePreset.swift` and `TextureRenderer.swift` unchanged. `CustomPaper.swift` contains the model and conversion portion extracted from Deckle's `PaperMill.swift`. The renderer produces reusable tiles rather than a screen-sized image on every refresh. It supports legacy, spectral, spectral-plus and spectral-fiber recipes. The field, grain and composite caches each hold two entries, enough for a single look at two backing scales. Revisiting an evicted texture regenerates its tile.
+
+PaperCore’s `GrainSize` defines the four accepted scales. The picker, settings normalization and archive validation all use it. The matte range is 0–1. Older settings and looks default to zero. The first saved look with 4× grain or nonzero matte uses the same version 2 collection as extended recipes. See [backup compatibility](/docs/development/recipes/#moving-between-versions).
+
+`PaperState.adjustments` reads the effective look once for both the sample and overlay. Size changes the grain field. Strength changes grain opacity. Matte changes only the tint composite and reuses the grain tile. Intensity controls final opacity. Include the display scale in the preview task identity so a move between displays requests the right tile.
 
 The built-in catalog comes directly from Deckle. Paper places its default Soft Wove first instead of maintaining a separate subset of texture IDs. Per-display overrides change effective intensity independently of the selected look.
 
-Read [third-party notices](https://github.com/aindaco1/paper/blob/689f49e3ff9289c180d92f18c489352a897053e8/THIRD_PARTY_NOTICES.md) and [the vendor manifest](https://github.com/aindaco1/paper/blob/689f49e3ff9289c180d92f18c489352a897053e8/docs/vendor-sources.json) for exact revisions, hashes and retained licenses. Importing a recipe changes its local identity while preserving its rendering seed; see [recipes](/docs/development/recipes/).
+Read [third-party notices](https://github.com/aindaco1/paper/blob/51ff2295b5da2f5411941c8a45c215daa5692643/THIRD_PARTY_NOTICES.md) and [the vendor manifest](https://github.com/aindaco1/paper/blob/51ff2295b5da2f5411941c8a45c215daa5692643/docs/vendor-sources.json) for exact revisions, hashes and retained licenses. Importing a recipe changes its local identity while preserving its rendering seed; see [recipes](/docs/development/recipes/).
 
 ## System behavior
 
@@ -57,11 +61,11 @@ App activation, display changes, sleep/wake and session changes feed narrow adap
 
 ## Local state and services
 
-Settings use the `xyz.dustwave.paper` preferences domain. The paper collection stores recipes and their library references together. Invalid or over-capacity library merges leave the existing collection unchanged; unreadable settings are retained for recovery and leave the overlay off.
+Settings use the `xyz.dustwave.paper` preferences domain. The paper collection stores recipes and their library references together. The first write requiring Deckle 2.0 data saves the entire collection to `collection.v2`, leaving the previous `collection.v1` or legacy keys available to older builds. Later writes stay on v2, even after removing the last v4 recipe. The new build reads v2 first. It never merges separate downgrade edits automatically. Exported archives choose the lowest compatible version based on their current contents. Invalid or over-capacity library merges leave the existing collection unchanged; unreadable settings are retained for recovery and leave the overlay off.
 
 Desk profiles, app assignments, shortcut bindings and other device-specific settings are local. Library exports include custom papers, favorites and saved looks, not every preference.
 
-The pinned Dust Wave Platform desktop package supplies Sparkle update integration and reviewed diagnostics mechanics. Paper retains its own report schema and submission destination. There is no speech or AI runtime in the app. See [privacy](/privacy/), [desktop integration](https://github.com/aindaco1/paper/blob/689f49e3ff9289c180d92f18c489352a897053e8/docs/SHARED_DESKTOP_MIGRATION.md), and [release workflow](/docs/operations/releasing/).
+The pinned Dust Wave Platform desktop package supplies Sparkle update integration and reviewed diagnostics mechanics. Paper retains its own report schema and submission destination. There is no speech or AI runtime in the app. See [privacy](/privacy/), [desktop integration](https://github.com/aindaco1/paper/blob/51ff2295b5da2f5411941c8a45c215daa5692643/docs/SHARED_DESKTOP_MIGRATION.md), and [release workflow](/docs/operations/releasing/).
 
 ## Changing the code
 
@@ -69,4 +73,4 @@ Keep new policy testable in `PaperCore` and Apple APIs in narrow adapters. Reuse
 
 ## Source material
 
-This page follows Paper source at [`689f49e`](https://github.com/aindaco1/paper/tree/689f49e3ff9289c180d92f18c489352a897053e8). [docs/architecture.md](https://github.com/aindaco1/paper/blob/689f49e3ff9289c180d92f18c489352a897053e8/docs/architecture.md) is its maintained source. Website service details, where present, are maintained here.
+This page follows Paper source at [`51ff229`](https://github.com/aindaco1/paper/tree/51ff2295b5da2f5411941c8a45c215daa5692643). [docs/architecture.md](https://github.com/aindaco1/paper/blob/51ff2295b5da2f5411941c8a45c215daa5692643/docs/architecture.md) is its maintained source. Website service details, where present, are maintained here.

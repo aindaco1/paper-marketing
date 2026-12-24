@@ -22,4 +22,4 @@ Paper es una app gratuita y de código abierto que añade texturas a los Mac con
 
 ## Código y versión publicada
 
-La app disponible para descargar es **Paper 1.0.5**. Esta documentación sigue el commit [`689f49e`](https://github.com/aindaco1/paper/tree/689f49e3ff9289c180d92f18c489352a897053e8). Consulta el [mapa de fuentes](/es/docs/reference/source-map/) y el [historial de cambios](/es/docs/reference/changelog/).
+La app disponible para descargar es **Paper 1.1.0**. Esta documentación sigue el commit [`51ff229`](https://github.com/aindaco1/paper/tree/51ff2295b5da2f5411941c8a45c215daa5692643). Consulta el [mapa de fuentes](/es/docs/reference/source-map/) y el [historial de cambios](/es/docs/reference/changelog/).

@@ -100,6 +100,7 @@ module SyncPaperDocs
     manifest = JSON.parse(read.call('docs/vendor-sources.json'))
     deckle = manifest.find { |entry| entry['repository'].include?('/deckle') }
     product['docs_source_commit'] = commit
+    product['deckle']['url'] = deckle.fetch('repository')
     product['deckle']['commit'] = deckle.fetch('commit')
     icon = ROOT.join(product['app_icon']['path'].sub(%r{^/}, ''))
     product['app_icon']['sha256'] = Digest::SHA256.file(icon).hexdigest
@@ -150,7 +151,7 @@ module SyncPaperDocs
 
       ## Deckle
 
-      [Deckle and its contributors](https://github.com/YellowFoxH4XOR/deckle) built the texture renderer and paper catalog used by Paper. Paper retains `TextureRenderer.swift` and `TexturePreset.swift` unchanged at revision [`#{deckle['commit']}`](https://github.com/YellowFoxH4XOR/deckle/tree/#{deckle['commit']}). Its `CustomPaper.swift` is the model/conversion portion extracted from Deckle's `PaperMill.swift`. Overlay drawing follows Deckle's tiled-layer approach.
+      [Deckle and its contributors](#{deckle['repository']}) built the texture renderer and paper catalog used by Paper. Paper retains `TextureRenderer.swift` and `TexturePreset.swift` unchanged at revision [`#{deckle['commit']}`](#{deckle['repository']}/tree/#{deckle['commit']}). Its `CustomPaper.swift` is the model/conversion portion extracted from Deckle's `PaperMill.swift`. Overlay drawing follows Deckle's tiled-layer approach.
 
       All 26 built-in textures come from that pinned catalog. The samples on this website are exported from that same renderer. This is code reuse, not just visual inspiration. Thank you to everyone who made it available.
 

@@ -3,7 +3,7 @@ title: Recipes and backups
 description: Recipes and backups for Paper, the free and open-source macOS paper-texture
   app.
 lang: en
-source_commit: 689f49e3ff9289c180d92f18c489352a897053e8
+source_commit: 51ff2295b5da2f5411941c8a45c215daa5692643
 generated: true
 parent: Development
 nav_order: 3
@@ -15,13 +15,13 @@ Paper imports Deckle-compatible JSON recipes, including files ending in `.deckle
 
 ## Import an example
 
-Save [Soft Linen](https://github.com/aindaco1/paper/blob/689f49e3ff9289c180d92f18c489352a897053e8/docs/examples/soft-linen.decklepaper.json) and choose **Import paper…** in Paper. You can select more than one file. Invalid files report an error while valid files still import.
+Save [Soft Linen](https://github.com/aindaco1/paper/blob/51ff2295b5da2f5411941c8a45c215daa5692643/docs/examples/soft-linen.decklepaper.json) and choose **Import paper…** in Paper. You can select more than one file. Invalid files report an error while valid files still import.
 
 Each file is limited to 1 MiB (1,048,576 bytes), and Paper stores up to 50 custom papers. Each imported recipe receives a fresh local ID while keeping its rendering seed. Importing a recipe twice is different from reimporting an unchanged library backup.
 
 ## Recipe fields
 
-The canonical model and conversion are in [`CustomPaper.swift`](https://github.com/aindaco1/paper/blob/689f49e3ff9289c180d92f18c489352a897053e8/Sources/Paper/Vendor/Deckle/CustomPaper.swift), extracted from the pinned Deckle source. Prefer that implementation when extending a recipe rather than inventing a second schema.
+The canonical model and conversion are in [`CustomPaper.swift`](https://github.com/aindaco1/paper/blob/51ff2295b5da2f5411941c8a45c215daa5692643/Sources/Paper/Vendor/Deckle/CustomPaper.swift), extracted from the pinned Deckle source. Prefer that implementation when extending a recipe rather than inventing a second schema.
 
 | Field | Meaning |
 | --- | --- |
@@ -29,33 +29,44 @@ The canonical model and conversion are in [`CustomPaper.swift`](https://github.c
 | `tintRed`, `tintGreen`, `tintBlue` | Texture tint channels |
 | `wash` | Tint wash strength |
 | `weave`, `blotch` | Weave and low-frequency texture contributions |
-| `engineVersion` | Rendering engine: legacy (1), spectral (2), or spectral-plus (3) |
+| `engineVersion` | Rendering engine: legacy (1), spectral (2), spectral-plus (3), or spectral-fiber (4) |
 | `seed` | Deterministic rendering seed |
-| `fiberAngle`, `fiberStrength`, `surfaceRoughness` | Spectral-plus controls |
+| `fiberAngle`, `fiberStrength`, `surfaceRoughness` | Fiber controls for versions 3 and 4 |
 | `darkGrainStrength`, `lightGrainStrength` | Optional grain-strength overrides |
+| `darkColor`, `lightColor` | Optional RGB colors for dark and light flecks |
+| `baseOctaves` | Up to six grain layers with cell size and positive weight |
+| `weavePeriod`, `darkPaper` | Optional weave spacing and light or dark classification |
 
 Older recipes can omit newer fields. The decoder supplies compatibility defaults and derives a deterministic legacy seed from the original identity when needed. The renderer clamps rendering parameters; Paper rejects nonfinite numeric values and unsupported/incomplete data. Names are stripped of control characters and surrounding whitespace, must remain readable, and are limited to 80 characters.
 
-Paper exposes import/removal controls, not a recipe editor or online gallery.
+Paper keeps the original engine for each imported recipe. An older legacy paper may change appearance once because the renderer now uses its saved seed instead of its local ID. Importing the same file again reproduces its grain.
+
+Deckle 2.0 uses the fourth engine for built-ins and new papers. It draws tapered strands along the chosen angle and gives each built-in its own seed. A saved look that references a built-in follows that change. The Museum Studies below stay on version 3.
 
 ## Library backups
 
 **Export library…** produces a versioned JSON backup of custom recipes, favorites and up to eight saved looks. **Import library…** merges that snapshot with the current collection. It remaps conflicting recipe/look IDs together and does not duplicate unchanged reimports. Invalid or over-capacity merges make no changes.
 
-A backup has the same 1 MiB size limit. It does not include the selected city, app rules, display identities, desk profiles, shortcut bindings, or every other setting. See [`PaperArchive.swift`](https://github.com/aindaco1/paper/blob/689f49e3ff9289c180d92f18c489352a897053e8/Sources/Paper/PaperArchive.swift) and its tests for the exact merge behavior.
+A backup has the same 1 MiB size limit. It does not include the selected city, app rules, display identities, desk profiles, shortcut bindings, or every other setting. See [`PaperArchive.swift`](https://github.com/aindaco1/paper/blob/51ff2295b5da2f5411941c8a45c215daa5692643/Sources/Paper/PaperArchive.swift) and its tests for the exact merge behavior.
+
+### Moving between versions
+
+Export a library backup before switching versions. Paper writes version 1 backups for compatible collections. Paper uses version 2 for a saved look with **Extra coarse** grain or a nonzero **Matte finish**. A v4 recipe or any of the new color, octave, weave period or classification fields also requires version 2. Paper 1.1 reads both versions. Looks without a finish use 0%.
+
+Paper 1.0.5 can still open the local library as it stood before the first incompatible save. It cannot see newer additions. Opening the newer build again returns to its separate library. Export any edits made in the older build and import that backup into the newer one to bring those edits across. Settings such as selected texture and app assignments are shared across builds and may reset if an older version cannot find a referenced item.
 
 ## Credit
 
-Deckle's contributors built the recipe model, preset conversion and texture renderer used here. Paper retains their MIT notices and records the exact source in [the vendor manifest](https://github.com/aindaco1/paper/blob/689f49e3ff9289c180d92f18c489352a897053e8/docs/vendor-sources.json). See [all third-party notices](https://github.com/aindaco1/paper/blob/689f49e3ff9289c180d92f18c489352a897053e8/THIRD_PARTY_NOTICES.md).
+Deckle's contributors built the recipe model, preset conversion and texture renderer used here. Paper retains their MIT notices and records the exact source in [the vendor manifest](https://github.com/aindaco1/paper/blob/51ff2295b5da2f5411941c8a45c215daa5692643/docs/vendor-sources.json). See [all third-party notices](https://github.com/aindaco1/paper/blob/51ff2295b5da2f5411941c8a45c215daa5692643/THIRD_PARTY_NOTICES.md).
 
 ## Museum studies
 
 Import any of these optional Spectral+ recipes using **Import paper…**.
 Try 20–35% intensity over text, fine drawing or monochrome photographs.
 
-- [Kanagawa Fibre](https://github.com/aindaco1/paper/blob/689f49e3ff9289c180d92f18c489352a897053e8/docs/examples/met-45434.decklepaper.json) draws on the light edges of [Hokusai's woodblock print](https://www.metmuseum.org/art/collection/search/45434).
-- [Copperplate](https://github.com/aindaco1/paper/blob/689f49e3ff9289c180d92f18c489352a897053e8/docs/examples/met-336228.decklepaper.json) uses [Dürer's Melencolia I](https://www.metmuseum.org/art/collection/search/336228) as a fine-line reference.
-- [Silver Street](https://github.com/aindaco1/paper/blob/689f49e3ff9289c180d92f18c489352a897053e8/docs/examples/met-631027.decklepaper.json) takes its warmer tone from the [street photograph](https://www.metmuseum.org/art/collection/search/631027).
+- [Kanagawa Fibre](https://github.com/aindaco1/paper/blob/51ff2295b5da2f5411941c8a45c215daa5692643/docs/examples/met-45434.decklepaper.json) draws on the light edges of [Hokusai's woodblock print](https://www.metmuseum.org/art/collection/search/45434).
+- [Copperplate](https://github.com/aindaco1/paper/blob/51ff2295b5da2f5411941c8a45c215daa5692643/docs/examples/met-336228.decklepaper.json) uses [Dürer's Melencolia I](https://www.metmuseum.org/art/collection/search/336228) as a fine-line reference.
+- [Silver Street](https://github.com/aindaco1/paper/blob/51ff2295b5da2f5411941c8a45c215daa5692643/docs/examples/met-631027.decklepaper.json) takes its warmer tone from the [street photograph](https://www.metmuseum.org/art/collection/search/631027).
 
 The Met marks each image public domain. The recipes contain parameters and a
 fixed seed only. A bright, low-variance edge in a digitization can include
@@ -70,4 +81,4 @@ Deckle renders the grain procedurally. No museum image is bundled.
 
 ## Source material
 
-This page follows Paper source at [`689f49e`](https://github.com/aindaco1/paper/tree/689f49e3ff9289c180d92f18c489352a897053e8). [docs/recipes.md](https://github.com/aindaco1/paper/blob/689f49e3ff9289c180d92f18c489352a897053e8/docs/recipes.md) is its maintained source. Website service details, where present, are maintained here.
+This page follows Paper source at [`51ff229`](https://github.com/aindaco1/paper/tree/51ff2295b5da2f5411941c8a45c215daa5692643). [docs/recipes.md](https://github.com/aindaco1/paper/blob/51ff2295b5da2f5411941c8a45c215daa5692643/docs/recipes.md) is its maintained source. Website service details, where present, are maintained here.

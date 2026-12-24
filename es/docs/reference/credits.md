@@ -14,11 +14,11 @@ Paper es gratis y de código abierto, y siempre lo será. Buena parte de lo que 
 
 ## Deckle
 
-[Deckle y quienes contribuyen al proyecto](https://github.com/YellowFoxH4XOR/deckle) crearon el motor de texturas y el catálogo de papeles que usa Paper. Paper conserva `TextureRenderer.swift` y `TexturePreset.swift` sin cambios en la revisión [`cb4eb09dc117bb046c3ca83b782c5a9ed53dfd91`](https://github.com/YellowFoxH4XOR/deckle/tree/cb4eb09dc117bb046c3ca83b782c5a9ed53dfd91). Su `CustomPaper.swift` contiene el modelo y la conversión extraídos de `PaperMill.swift`. Las ventanas de textura siguen el enfoque de capas en mosaico de Deckle.
+[Deckle y quienes contribuyen al proyecto](https://github.com/Kelvanic/deckle) crearon el motor de texturas y el catálogo de papeles que usa Paper. Paper conserva `TextureRenderer.swift` y `TexturePreset.swift` sin cambios en la revisión [`ae6822d79dce694d368133f02bb862ad91b1d5f2`](https://github.com/Kelvanic/deckle/tree/ae6822d79dce694d368133f02bb862ad91b1d5f2). Su `CustomPaper.swift` contiene el modelo y la conversión extraídos de `PaperMill.swift`. Las ventanas de textura siguen el enfoque de capas en mosaico de Deckle.
 
 Las 26 texturas incluidas vienen de ese catálogo. Las muestras de esta web se exportan con el mismo motor. Hay código compartido detrás, además de inspiración visual. Gracias a quienes lo pusieron a disposición de los demás.
 
-Copyright (c) 2026 Deckle contributors. [Licencia MIT completa](/assets/licenses/Deckle-MIT.txt). El [manifiesto de dependencias de Paper](https://github.com/aindaco1/paper/blob/689f49e3ff9289c180d92f18c489352a897053e8/docs/vendor-sources.json) registra los hashes y las rutas exactas del código.
+Copyright (c) 2026 Deckle contributors. [Licencia MIT completa](/assets/licenses/Deckle-MIT.txt). El [manifiesto de dependencias de Paper](https://github.com/aindaco1/paper/blob/51ff2295b5da2f5411941c8a45c215daa5692643/docs/vendor-sources.json) registra los hashes y las rutas exactas del código.
 
 Paper es una app independiente. Este reconocimiento no implica que los proyectos originales la respalden.
 
@@ -31,7 +31,7 @@ Paper es una app independiente. Este reconocimiento no implica que los proyectos
 - [Sparkle](https://sparkle-project.org/) se encarga de las actualizaciones firmadas. Su licencia se distribuye con Paper.
 - Las herramientas de pruebas de pantalla derivadas de OwlSwitch usan GPL-3.0 y se mantienen separadas. No se incluyen dentro de Paper.app.
 
-Los [avisos completos de terceros](https://github.com/aindaco1/paper/blob/689f49e3ff9289c180d92f18c489352a897053e8/THIRD_PARTY_NOTICES.md) conservan las licencias y la procedencia de las dependencias.
+Los [avisos completos de terceros](https://github.com/aindaco1/paper/blob/51ff2295b5da2f5411941c8a45c215daa5692643/THIRD_PARTY_NOTICES.md) conservan las licencias y la procedencia de las dependencias.
 
 <a id="this-website"></a>
 
