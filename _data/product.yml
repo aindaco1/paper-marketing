@@ -2,13 +2,13 @@
 name: Paper
 repository: https://github.com/aindaco1/paper
 latest_release:
-  version: 1.0.5
-  tag: v1.0.5
-  published_at: '2026-12-24T03:18:45Z'
-  url: https://github.com/aindaco1/paper/releases/tag/v1.0.5
-  download: https://github.com/aindaco1/paper/releases/download/v1.0.5/Paper-1.0.5-arm64.dmg
-  source: https://github.com/aindaco1/paper/releases/download/v1.0.5/Paper-1.0.5-source.zip
-  studies: https://github.com/aindaco1/paper/releases/download/v1.0.5/Paper-Museum-Studies.zip
+  version: 1.1.0
+  tag: v1.1.0
+  published_at: '2026-12-24T17:41:20Z'
+  url: https://github.com/aindaco1/paper/releases/tag/v1.1.0
+  download: https://github.com/aindaco1/paper/releases/download/v1.1.0/Paper-1.1.0-arm64.dmg
+  source: https://github.com/aindaco1/paper/releases/download/v1.1.0/Paper-1.1.0-source.zip
+  studies: https://github.com/aindaco1/paper/releases/download/v1.1.0/Paper-Museum-Studies.zip
 requirements:
   macos: 13+
   architecture: Apple Silicon
@@ -16,6 +16,6 @@ app_icon:
   path: "/assets/images/paper-icon.png"
   sha256: ced1a608191bc53a44cf8be04f650d1382068f5ca9268cdf47b0589e3e9fa231
 deckle:
-  url: https://github.com/YellowFoxH4XOR/deckle
-  commit: cb4eb09dc117bb046c3ca83b782c5a9ed53dfd91
-docs_source_commit: 689f49e3ff9289c180d92f18c489352a897053e8
+  url: https://github.com/Kelvanic/deckle
+  commit: ae6822d79dce694d368133f02bb862ad91b1d5f2
+docs_source_commit: 51ff2295b5da2f5411941c8a45c215daa5692643

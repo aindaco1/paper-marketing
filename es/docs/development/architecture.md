@@ -2,7 +2,7 @@
 title: Arquitectura
 description: Arquitectura de Paper, la app gratuita y de código abierto para macOS.
 lang: es
-source_commit: 689f49e3ff9289c180d92f18c489352a897053e8
+source_commit: 51ff2295b5da2f5411941c8a45c215daa5692643
 generated: true
 parent: Desarrollo
 nav_order: 2
@@ -47,11 +47,15 @@ Los archivos sin directorio indicado están en `Sources/Paper/`.
 
 ## Renderizado y procedencia
 
-Paper conserva sin cambios las versiones fijadas de `TexturePreset.swift` y `TextureRenderer.swift` de Deckle. `CustomPaper.swift` contiene el modelo y la conversión extraídos de `PaperMill.swift`. El motor genera mosaicos reutilizables en lugar de una imagen del tamaño de la pantalla en cada actualización. Admite los motores legacy, spectral y spectral-plus, con cachés de tamaño limitado.
+Paper conserva sin cambios las versiones fijadas de `TexturePreset.swift` y `TextureRenderer.swift` de Deckle. `CustomPaper.swift` contiene el modelo y la conversión extraídos de `PaperMill.swift`. El motor genera mosaicos reutilizables y admite recetas legacy, spectral, spectral-plus y spectral-fiber. Las cachés de campo, grano y composición guardan dos entradas cada una. Así cabe un estilo a dos escalas de pantalla. Al volver a una textura que ha salido de la caché, el motor regenera el mosaico.
+
+`GrainSize`, en PaperCore, define las cuatro escalas admitidas. El selector, la normalización de ajustes y la validación de copias comparten esos valores. El acabado mate va de 0 a 1. Los ajustes y estilos anteriores usan cero. El primer estilo guardado con grano a 4× o acabado mate superior a cero usa la misma colección de versión 2 que las recetas ampliadas. Consulta la [compatibilidad de las copias](/docs/development/recipes/#moving-between-versions).
+
+`PaperState.adjustments` lee el estilo activo una vez para la muestra y la capa de pantalla. El tamaño cambia el campo de grano y la intensidad del grano regula su opacidad. El acabado mate solo afecta a la composición del tinte y reutiliza el mosaico del grano. Intensity controla la opacidad final. Incluye la escala de pantalla en la identidad de la tarea de previsualización para pedir el mosaico adecuado al cambiar de pantalla.
 
 El catálogo viene directamente de Deckle. Paper coloca Soft Wove primero como opción inicial, sin mantener una lista aparte de identificadores. Los ajustes por pantalla cambian la intensidad efectiva de forma independiente al aspecto elegido.
 
-Los [avisos de terceros](https://github.com/aindaco1/paper/blob/689f49e3ff9289c180d92f18c489352a897053e8/THIRD_PARTY_NOTICES.md) y el [manifiesto de dependencias](https://github.com/aindaco1/paper/blob/689f49e3ff9289c180d92f18c489352a897053e8/docs/vendor-sources.json) recogen las revisiones, los hashes y las licencias. Importar una receta cambia su identidad local y conserva la semilla de renderizado; consulta [recetas](/es/docs/development/recipes/).
+Los [avisos de terceros](https://github.com/aindaco1/paper/blob/51ff2295b5da2f5411941c8a45c215daa5692643/THIRD_PARTY_NOTICES.md) y el [manifiesto de dependencias](https://github.com/aindaco1/paper/blob/51ff2295b5da2f5411941c8a45c215daa5692643/docs/vendor-sources.json) recogen las revisiones, los hashes y las licencias. Importar una receta cambia su identidad local y conserva la semilla de renderizado; consulta [recetas](/es/docs/development/recipes/).
 
 <a id="system-behavior"></a>
 
@@ -67,11 +71,11 @@ Las pruebas de `PaperCore` comprueban las reglas. No demuestran el comportamient
 
 ## Estado local y servicios
 
-Los ajustes usan el dominio de preferencias `xyz.dustwave.paper`. Las recetas y las referencias de la biblioteca se guardan juntas. Si una fusión de biblioteca es inválida o supera los límites, la colección existente no cambia. Los ajustes ilegibles se conservan para recuperarlos y la textura queda desactivada.
+Los ajustes usan el dominio de preferencias `xyz.dustwave.paper`. La colección guarda juntas las recetas y sus referencias. La primera vez que se necesitan los campos nuevos, Paper guarda toda la colección en `collection.v2` y conserva `collection.v1` o las claves anteriores para las versiones antiguas. Sigue usando v2 aunque elimines la última receta v4. Al abrir la app, Paper busca primero v2. Los cambios hechos en una versión anterior se importan a mano. Al exportar, Paper elige la versión más antigua compatible con el contenido actual. Una importación inválida o demasiado grande deja intacta la colección. Si no puede leer los ajustes, Paper los conserva para su recuperación y desactiva la textura.
 
 Los perfiles de escritorio, las asignaciones a apps, los atajos y otros ajustes del equipo se guardan localmente. Las exportaciones incluyen papeles personalizados, favoritos y aspectos guardados, pero no todas las preferencias.
 
-El paquete de escritorio de Dust Wave Platform, fijado a una revisión concreta, integra Sparkle y el diagnóstico con revisión previa. Paper mantiene su propio esquema de informes y destino de envío. La app no incluye un motor de voz ni de IA. Consulta [privacidad](/es/privacy/), [integración de escritorio](https://github.com/aindaco1/paper/blob/689f49e3ff9289c180d92f18c489352a897053e8/docs/SHARED_DESKTOP_MIGRATION.md) y [publicación](/es/docs/operations/releasing/).
+El paquete de escritorio de Dust Wave Platform, fijado a una revisión concreta, integra Sparkle y el diagnóstico con revisión previa. Paper mantiene su propio esquema de informes y destino de envío. La app no incluye un motor de voz ni de IA. Consulta [privacidad](/es/privacy/), [integración de escritorio](https://github.com/aindaco1/paper/blob/51ff2295b5da2f5411941c8a45c215daa5692643/docs/SHARED_DESKTOP_MIGRATION.md) y [publicación](/es/docs/operations/releasing/).
 
 <a id="changing-the-code"></a>
 
@@ -83,4 +87,4 @@ Mantén las nuevas reglas comprobables en `PaperCore` y las API de Apple en adap
 
 ## Material de origen
 
-Esta página sigue el código de Paper en [`689f49e`](https://github.com/aindaco1/paper/tree/689f49e3ff9289c180d92f18c489352a897053e8). Su contenido técnico se mantiene en [docs/architecture.md](https://github.com/aindaco1/paper/blob/689f49e3ff9289c180d92f18c489352a897053e8/docs/architecture.md). Los detalles sobre los servicios de este sitio web se mantienen aquí.
+Esta página sigue el código de Paper en [`51ff229`](https://github.com/aindaco1/paper/tree/51ff2295b5da2f5411941c8a45c215daa5692643). Su contenido técnico se mantiene en [docs/architecture.md](https://github.com/aindaco1/paper/blob/51ff2295b5da2f5411941c8a45c215daa5692643/docs/architecture.md). Los detalles sobre los servicios de este sitio web se mantienen aquí.

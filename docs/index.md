@@ -20,4 +20,4 @@ Paper is a free, open-source texture overlay for Apple Silicon Macs. These guide
 
 ## Source and release
 
-The downloadable app is **Paper 1.0.5**. These docs follow source commit [`689f49e`](https://github.com/aindaco1/paper/tree/689f49e3ff9289c180d92f18c489352a897053e8). See the [source map](/docs/reference/source-map/) and [changelog](/docs/reference/changelog/).
+The downloadable app is **Paper 1.1.0**. These docs follow source commit [`51ff229`](https://github.com/aindaco1/paper/tree/51ff2295b5da2f5411941c8a45c215daa5692643). See the [source map](/docs/reference/source-map/) and [changelog](/docs/reference/changelog/).

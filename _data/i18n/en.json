@@ -34,7 +34,7 @@
     "sample_sign": "Anyway. Back to it.",
     "toggle": "Paper texture",
     "intensity": "Intensity",
-    "preview_note": "A web preview using real Deckle texture tiles. Your display and settings will look a little different.",
+    "preview_note": "This preview uses real Deckle textures. We turned up the intensity so you can see the grain. Paper starts at 22%.",
     "preview_off": "Texture off",
     "preview_on": "Texture on",
     "swatches": [
@@ -57,7 +57,7 @@
       {
         "number": "01",
         "title": "Find your kind of paper.",
-        "body": "26 textures, from quiet Soft Wove to something with a bit more character. Save your favorites and the looks you keep coming back to."
+        "body": "Pick one of 26 textures. Keep the warmth of Book Cream and turn down the grain, or bring out the weave in Artist Canvas. Save the combination you like."
       },
       {
         "number": "02",
@@ -76,7 +76,7 @@
     "workflow_link": "Meet the controls",
     "studies": "Try Kanagawa Fibre behind a page of text, Copperplate over a sketch or Silver Street with a photograph. Unzip the recipes, choose Import paper… and select all three files together.",
     "studies_link": "Download the three recipes (ZIP)",
-    "workflow_note": "A reading strip, a warm Desk Lamp, and saved desk setups are there when you want them, too.",
+    "workflow_note": "Try Soft Wove with Matte finish at 25% for reading. Save it as a look and have Paper switch to it when you open your reader.",
     "faq_label": "04 / A FEW REASONABLE QUESTIONS",
     "faq_title": "Before you put paper on your computer.",
     "faqs": [
@@ -110,6 +110,7 @@
     "support_body": "If you’d like to support Dust Wave, thank you. Donations are optional. Everyone gets the same free app.",
     "bottom_title": "All right. Let’s put some paper on it.",
     "release_summaries": {
+      "v1.1.0": "In 1.1.0, soften the contrast with Matte finish or try Extra coarse for a bigger weave. Your words stay the same size.",
       "v1.0.5": "Three new paper recipes take their cues from a woodblock print, an engraving and a photograph at The Met.",
       "v1.0.4": "The new guides show you how to save a look, import a texture and find out why Paper is paused.",
       "v1.0.3": "The texture stays put when you reveal the Dock or use Command-Tab. It hides during Mission Control and returns when you leave."

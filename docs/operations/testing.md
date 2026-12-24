@@ -2,7 +2,7 @@
 title: Testing
 description: Testing for Paper, the free and open-source macOS paper-texture app.
 lang: en
-source_commit: 689f49e3ff9289c180d92f18c489352a897053e8
+source_commit: 51ff2295b5da2f5411941c8a45c215daa5692643
 generated: true
 parent: Operations
 nav_order: 1
@@ -12,9 +12,9 @@ nav_order: 1
 
 This file separates automated evidence, local app acceptance and broader release qualification.
 
-For the current release, see [Paper 1.0.5 validation](https://github.com/aindaco1/paper/blob/689f49e3ff9289c180d92f18c489352a897053e8/docs/validation/1.0.5.md). The versioned results below are historical.
+For the current release, see [Paper 1.1.0 validation](https://github.com/aindaco1/paper/blob/51ff2295b5da2f5411941c8a45c215daa5692643/docs/validation/1.1.0.md). The versioned results below are historical.
 
-The Dock/Command-Tab fix has separate [regression evidence](https://github.com/aindaco1/paper/blob/689f49e3ff9289c180d92f18c489352a897053e8/docs/validation/dock-command-tab.md),
+The Dock/Command-Tab fix has separate [regression evidence](https://github.com/aindaco1/paper/blob/51ff2295b5da2f5411941c8a45c215daa5692643/docs/validation/dock-command-tab.md),
 including real desktop interaction tests and the corrected overview policy.
 
 Automated coverage includes the retained Deckle renderer suite and Record login-service tests, plus Paper's schedule boundaries, DST behavior, snooze expiry, manual-off/display/app/power precedence, corrupt-data recovery, recipe identity/seed compatibility, partial import failures, and overlay window input/focus configuration.
@@ -34,4 +34,4 @@ The declared deployment floor is macOS 13 with an arm64 binary. Runtime testing 
 
 ## Source material
 
-This page follows Paper source at [`689f49e`](https://github.com/aindaco1/paper/tree/689f49e3ff9289c180d92f18c489352a897053e8). [docs/testing.md](https://github.com/aindaco1/paper/blob/689f49e3ff9289c180d92f18c489352a897053e8/docs/testing.md) is its maintained source. Website service details, where present, are maintained here.
+This page follows Paper source at [`51ff229`](https://github.com/aindaco1/paper/tree/51ff2295b5da2f5411941c8a45c215daa5692643). [docs/testing.md](https://github.com/aindaco1/paper/blob/51ff2295b5da2f5411941c8a45c215daa5692643/docs/testing.md) is its maintained source. Website service details, where present, are maintained here.

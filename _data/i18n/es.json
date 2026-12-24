@@ -34,7 +34,7 @@
     "sample_sign": "Bueno. A lo nuestro.",
     "toggle": "Textura de papel",
     "intensity": "Intensidad",
-    "preview_note": "Una muestra web con texturas reales de Deckle. El resultado variará según tu pantalla y tus ajustes.",
+    "preview_note": "Esta muestra usa texturas de Deckle. Subimos la intensidad para que se aprecie el grano. Paper empieza al 22%.",
     "preview_off": "Textura desactivada",
     "preview_on": "Textura activada",
     "swatches": [
@@ -57,7 +57,7 @@
       {
         "number": "01",
         "title": "Encuentra tu papel.",
-        "body": "26 texturas, desde la discreta Soft Wove hasta otras con más carácter. Guarda tus favoritas y las combinaciones a las que siempre vuelves."
+        "body": "Elige entre 26 texturas. Conserva el tono cálido de Book Cream y suaviza el grano, o resalta la trama de Artist Canvas. Guarda la combinación que más te guste."
       },
       {
         "number": "02",
@@ -76,7 +76,7 @@
     "workflow_link": "Conoce los controles",
     "studies": "Prueba Kanagawa Fibre con un texto, Copperplate con un dibujo o Silver Street con una foto. Descomprime las recetas, elige Import paper… y selecciona los tres archivos a la vez.",
     "studies_link": "Descargar las tres recetas (ZIP)",
-    "workflow_note": "También tienes una franja de lectura, una luz cálida y configuraciones de escritorio guardadas, por si te vienen bien.",
+    "workflow_note": "Prueba Soft Wove con Matte finish al 25% para leer. Guarda el estilo y dile a Paper que lo active al abrir tu app de lectura.",
     "faq_label": "04 / UNAS PREGUNTAS RAZONABLES",
     "faq_title": "Antes de ponerle papel al ordenador.",
     "faqs": [
@@ -110,6 +110,7 @@
     "support_body": "Si te apetece apoyar a Dust Wave, gracias. Las aportaciones son opcionales. Todo el mundo recibe la misma app gratuita.",
     "bottom_title": "Venga. Vamos a ponerle un poco de papel.",
     "release_summaries": {
+      "v1.1.0": "En la versión 1.1.0, suaviza el contraste con Matte finish o prueba Extra coarse para ampliar la trama. Las letras se quedan como están.",
       "v1.0.5": "Tres recetas nuevas se inspiran en una xilografía, un grabado y una fotografía del Met.",
       "v1.0.4": "Las nuevas guías explican cómo guardar un aspecto, importar una textura y averiguar por qué Paper está en pausa.",
       "v1.0.3": "La textura sigue visible al mostrar el Dock o usar Command-Tab. Se oculta durante Mission Control y vuelve al salir."

@@ -2,7 +2,7 @@
 title: Historial de cambios
 description: Historial de cambios de Paper, la app gratuita y de código abierto para macOS.
 lang: es
-source_commit: 689f49e3ff9289c180d92f18c489352a897053e8
+source_commit: 51ff2295b5da2f5411941c8a45c215daa5692643
 generated: true
 parent: Referencia
 nav_order: 1
@@ -11,12 +11,19 @@ nav_order: 1
 
 # Historial de cambios
 
-## [1.0.5](https://github.com/aindaco1/paper/blob/689f49e3ff9289c180d92f18c489352a897053e8/docs/releases/1.0.5.md) - 2026-12-23
+## [1.1.0](https://github.com/aindaco1/paper/blob/51ff2295b5da2f5411941c8a45c215daa5692643/docs/releases/1.1.0.md) - 2026-12-24
+
+- Ajusta el acabado mate y la fuerza del grano sin cambiar la intensidad general. Elige Extra coarse para ampliar el grano a 4×. Los estilos guardados recuerdan los tres ajustes.
+- La muestra de Ajustes se adapta a la escala de la pantalla y a la luminosidad del papel.
+- Deckle 2.0 permite importar recetas de fibras v4, reproducir el grano de recetas antiguas y reducir la memoria caché. Las texturas incluidas conservan sus nombres. La mayoría tiene un patrón nuevo.
+- Paper conserva la última biblioteca compatible con versiones anteriores. Consulta [cómo cambiar de versión y guardar copias](/docs/development/recipes/#moving-between-versions).
+
+## [1.0.5](https://github.com/aindaco1/paper/blob/51ff2295b5da2f5411941c8a45c215daa5692643/docs/releases/1.0.5.md) - 2026-12-23
 
 - Se añaden tres [estudios del museo](/docs/development/recipes/#museum-studies) para textos, dibujos de líneas finas y fotografías. Puedes importarlos juntos o elegir uno.
 - La guía explica cómo reproducir un estudio a partir de una imagen de dominio público del Met. Las pruebas cubren la importación, la conservación de las recetas y el detalle fino en ambas escalas de pantalla.
 
-## [1.0.4](https://github.com/aindaco1/paper/blob/689f49e3ff9289c180d92f18c489352a897053e8/docs/releases/1.0.4.md) - 2026-12-21
+## [1.0.4](https://github.com/aindaco1/paper/blob/51ff2295b5da2f5411941c8a45c215daa5692643/docs/releases/1.0.4.md) - 2026-12-21
 
 - Se añaden la [guía de uso](/es/guide/), la guía de [recetas y copias de seguridad](/es/docs/development/recipes/) y la de [arquitectura de la app](/es/docs/development/architecture/).
 - Las pruebas nativas ahora reconocen Mission Control en macOS 27.3.
@@ -44,7 +51,7 @@ nav_order: 1
 
 ## 0.4.2 - 2026-09-25
 
-- Actualiza el paquete de escritorio compartido a la versión 0.2.0 mediante la dependencia fijada de Dust Wave Platform. Se mantienen el consentimiento para las actualizaciones y el comportamiento de diagnóstico propio de Paper. Consulta el [registro de migración](https://github.com/aindaco1/paper/blob/689f49e3ff9289c180d92f18c489352a897053e8/docs/SHARED_DESKTOP_MIGRATION.md).
+- Actualiza el paquete de escritorio compartido a la versión 0.2.0 mediante la dependencia fijada de Dust Wave Platform. Se mantienen el consentimiento para las actualizaciones y el comportamiento de diagnóstico propio de Paper. Consulta el [registro de migración](https://github.com/aindaco1/paper/blob/51ff2295b5da2f5411941c8a45c215daa5692643/docs/SHARED_DESKTOP_MIGRATION.md).
 
 ## 0.4.1
 
@@ -67,4 +74,4 @@ Modo de apps seleccionadas, aspectos automáticos de día y noche, ajustes de in
 
 ## Material de origen
 
-Esta página sigue el código de Paper en [`689f49e`](https://github.com/aindaco1/paper/tree/689f49e3ff9289c180d92f18c489352a897053e8). Su contenido técnico se mantiene en [CHANGELOG.md](https://github.com/aindaco1/paper/blob/689f49e3ff9289c180d92f18c489352a897053e8/CHANGELOG.md). Los detalles sobre los servicios de este sitio web se mantienen aquí.
+Esta página sigue el código de Paper en [`51ff229`](https://github.com/aindaco1/paper/tree/51ff2295b5da2f5411941c8a45c215daa5692643). Su contenido técnico se mantiene en [CHANGELOG.md](https://github.com/aindaco1/paper/blob/51ff2295b5da2f5411941c8a45c215daa5692643/CHANGELOG.md). Los detalles sobre los servicios de este sitio web se mantienen aquí.

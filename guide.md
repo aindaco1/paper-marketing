@@ -2,7 +2,7 @@
 title: User guide
 description: User guide for Paper, the free and open-source macOS paper-texture app.
 lang: en
-source_commit: 689f49e3ff9289c180d92f18c489352a897053e8
+source_commit: 51ff2295b5da2f5411941c8a45c215daa5692643
 generated: true
 layout: page
 permalink: "/guide/"
@@ -13,7 +13,7 @@ nav_exclude: true
 
 Paper puts a paper texture over your Mac's displays. Your apps still work as usual: you can click, type, scroll, and move windows through it. Your documents stay exactly as they were. The computer is simply wearing a little paper.
 
-It works on Apple Silicon Macs with macOS 13 or later. **Free and open source. Always.** All 26 built-in textures come from [Deckle](https://github.com/YellowFoxH4XOR/deckle), whose contributors made the texture renderer and paper catalog that Paper uses. Thank you, Deckle.
+It works on Apple Silicon Macs with macOS 13 or later. **Free and open source. Always.** All 26 built-in textures come from [Deckle](https://github.com/Kelvanic/deckle), whose contributors made the texture renderer and paper catalog that Paper uses. Thank you, Deckle.
 
 For a first try, install Paper, leave **Soft Wove** selected, and adjust **Intensity** while looking at something you actually read. You can leave the rest alone until you want it.
 
@@ -51,15 +51,21 @@ Open **Your paper** in Settings and choose a **Texture**. Soft Wove is the start
 
 **Intensity** controls how much paper you see. Lower it for a faint surface, or raise it for a more noticeable effect. The range is 5–45%; you don't have to fill the slider to get your money's worth. When you return to a texture, Paper remembers the intensity you last used for it.
 
-**Grain** changes the size of the texture's detail. Choose **Fine** for smaller detail, **Natural** for its original scale, or **Coarse** for larger detail. This doesn't change your Mac's display resolution or the size of your text.
+**Matte finish** shifts the tint toward gray and makes the wash more opaque. That softens the contrast between the page and the text. Try 25% on Soft Wove. If small type becomes harder to read, lower the finish or return to 0%. This setting leaves the grain and physical reflections on the screen unchanged.
 
-If Intensity and Grain are unavailable, an automatic or app-specific saved look is currently supplying those settings. Select a texture or apply a saved look manually to leave automatic switching and adjust it yourself.
+**Grain size** changes the size of the texture’s details. Choose **Fine** (½×), **Natural** (1×), **Coarse** (2×) or **Extra coarse** (4×). Try Extra coarse on Artist Canvas to see the weave. Text stays the same size.
+
+**Grain strength** changes how visible the flecks are while leaving the tint alone. Start at 100%. Try 50% for a quieter page or 150% to bring out the grain. The range is 25–200%. On Evening Shade, the grain disappears at 25%. Raise the strength to 100% before comparing sizes.
+
+Clear Veil and other grain-free papers disable both grain controls and keep your choices for the next texture. You can still adjust Matte finish.
+
+If Intensity, Matte finish and both grain controls are unavailable, an automatic or app-specific saved look is currently supplying those settings. Select a texture or apply a saved look manually to leave automatic switching and adjust it yourself.
 
 ## Favorites and saved looks
 
 A **favorite** is a texture you want to find quickly. Click **Favorite** beside the current paper. Favorites move to the top of the texture picker and appear in the menu bar's **Favorites** menu. Click the star again to remove one from that list.
 
-A **saved look** keeps a texture, its intensity, and its grain settings together. You might save a faint Soft Wove as “Writing” and a stronger Book Cream as “Evening reading.”
+A **saved look** keeps a texture, its intensity, matte finish and grain settings together. You might save a faint Soft Wove as “Writing” and a stronger Book Cream as “Evening reading.”
 
 To make one, get the paper how you like it, then choose **Saved looks → Save current look…** and give it a name. Select that name from **Saved looks** to use it again. Paper keeps up to eight looks; saving with an existing name replaces that look. **Saved looks → Remove look** lets you clear one you no longer use.
 
@@ -190,7 +196,7 @@ Try the [museum studies](https://github.com/aindaco1/paper/releases/download/v1.
 
 Save a recipe to your Mac, choose Import paper…, and select the file. You can select several at once. Paper keeps up to 50 custom papers, with a 1 MB limit per file. If one file can't be imported, Paper reports it; other valid files in that selection can still be added.
 
-To try an example, open [Soft Linen](https://github.com/aindaco1/paper/blob/689f49e3ff9289c180d92f18c489352a897053e8/docs/examples/soft-linen.decklepaper.json) on GitHub and use **Download raw file**. Import the downloaded `.decklepaper.json` file into Paper. To remove a custom paper, select it and choose **Remove imported paper**. The built-in Deckle collection stays available.
+To try an example, open [Soft Linen](https://github.com/aindaco1/paper/blob/51ff2295b5da2f5411941c8a45c215daa5692643/docs/examples/soft-linen.decklepaper.json) on GitHub and use **Download raw file**. Import the downloaded `.decklepaper.json` file into Paper. To remove a custom paper, select it and choose **Remove imported paper**. The built-in Deckle collection stays available.
 
 ### Back up your collection
 
@@ -206,8 +212,8 @@ Paper doesn't capture what's on your screen, and it doesn't need Accessibility, 
 
 City searches use Apple's service, update checks use GitHub, and diagnostic reports are only sent after you review them and choose **Send**. The [privacy page](/privacy/) explains those connections.
 
-If something isn't behaving, choose **Help & diagnostics…** from Settings or the menu bar, or start with [Get help](/help/). Include what you were trying to do and what happened instead. For sensitive security reports, use the private channel in [Security](https://github.com/aindaco1/paper/blob/689f49e3ff9289c180d92f18c489352a897053e8/SECURITY.md).
+If something isn't behaving, choose **Help & diagnostics…** from Settings or the menu bar, or start with [Get help](/help/). Include what you were trying to do and what happened instead. For sensitive security reports, use the private channel in [Security](https://github.com/aindaco1/paper/blob/51ff2295b5da2f5411941c8a45c215daa5692643/SECURITY.md).
 
 ## Source material
 
-This page follows Paper source at [`689f49e`](https://github.com/aindaco1/paper/tree/689f49e3ff9289c180d92f18c489352a897053e8). [docs/user-guide.md](https://github.com/aindaco1/paper/blob/689f49e3ff9289c180d92f18c489352a897053e8/docs/user-guide.md) is its maintained source. Website service details, where present, are maintained here.
+This page follows Paper source at [`51ff229`](https://github.com/aindaco1/paper/tree/51ff2295b5da2f5411941c8a45c215daa5692643). [docs/user-guide.md](https://github.com/aindaco1/paper/blob/51ff2295b5da2f5411941c8a45c215daa5692643/docs/user-guide.md) is its maintained source. Website service details, where present, are maintained here.

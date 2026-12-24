@@ -67,7 +67,7 @@ def main():
         promise = json.loads((ROOT/f'_data/i18n/{language}.json').read_text())['promise']
         require(promise in homepage, f'{language}: missing free-forever promise')
         require(product['latest_release']['download'] in homepage, f'{language}: download differs from product data')
-        require('https://github.com/YellowFoxH4XOR/deckle' in homepage, f'{language}: missing Deckle credit')
+        require(product['deckle']['url'] in homepage, f'{language}: missing Deckle credit')
         support = (SITE/prefix/'support/index.html').read_text()
         for cadence in ('one_time','monthly'):
             require(f'data-support-cadence="{cadence}"' in support, f'{language}: missing support cadence')

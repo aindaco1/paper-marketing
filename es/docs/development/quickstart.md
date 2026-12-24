@@ -2,7 +2,7 @@
 title: Primeros pasos
 description: Primeros pasos de Paper, la app gratuita y de código abierto para macOS.
 lang: es
-source_commit: 689f49e3ff9289c180d92f18c489352a897053e8
+source_commit: 51ff2295b5da2f5411941c8a45c215daa5692643
 generated: true
 parent: Desarrollo
 nav_order: 1
@@ -35,7 +35,7 @@ Incluye pasos claros para reproducir el problema y las comprobaciones pertinente
 
 ## Usa las mismas herramientas que CI
 
-El [flujo de CI de la app](https://github.com/aindaco1/paper/blob/689f49e3ff9289c180d92f18c489352a897053e8/.github/workflows/ci.yml) fija Node **24.22.1** en el entorno **xcode-27**. Usa esa versión exacta de Node para reproducir CI en tu Mac. Node se usa en las comprobaciones de desarrollo; no se incluye en Paper.
+El [flujo de CI de la app](https://github.com/aindaco1/paper/blob/51ff2295b5da2f5411941c8a45c215daa5692643/.github/workflows/ci.yml) fija Node **24.22.1** en el entorno **xcode-27**. Usa esa versión exacta de Node para reproducir CI en tu Mac. Node se usa en las comprobaciones de desarrollo; no se incluye en Paper.
 
 El flujo también ejecuta la búsqueda de secretos en los archivos versionados y las pruebas de los oráculos de pantallas nativas en Python. Consulta el flujo fijado a este commit para ver la secuencia completa. Que CI pase no demuestra el comportamiento en pantallas reales, la notarización ni la instalación de actualizaciones.
 
@@ -43,4 +43,4 @@ El flujo también ejecuta la búsqueda de secretos en los archivos versionados y
 
 ## Material de origen
 
-Esta página sigue el código de Paper en [`689f49e`](https://github.com/aindaco1/paper/tree/689f49e3ff9289c180d92f18c489352a897053e8). Su contenido técnico se mantiene en [CONTRIBUTING.md](https://github.com/aindaco1/paper/blob/689f49e3ff9289c180d92f18c489352a897053e8/CONTRIBUTING.md). Los detalles sobre los servicios de este sitio web se mantienen aquí.
+Esta página sigue el código de Paper en [`51ff229`](https://github.com/aindaco1/paper/tree/51ff2295b5da2f5411941c8a45c215daa5692643). Su contenido técnico se mantiene en [CONTRIBUTING.md](https://github.com/aindaco1/paper/blob/51ff2295b5da2f5411941c8a45c215daa5692643/CONTRIBUTING.md). Los detalles sobre los servicios de este sitio web se mantienen aquí.

@@ -2,7 +2,7 @@
 title: Get help
 description: Get help for Paper, the free and open-source macOS paper-texture app.
 lang: en
-source_commit: 689f49e3ff9289c180d92f18c489352a897053e8
+source_commit: 51ff2295b5da2f5411941c8a45c215daa5692643
 generated: true
 layout: page
 permalink: "/help/"
@@ -15,7 +15,7 @@ Check [existing issues](https://github.com/aindaco1/paper/issues) first. Include
 
 Use **Help & diagnostics…** from settings or the menu bar. Review the JSON, save it locally, or explicitly send it to the public repository. Matching reports join an existing issue. The result includes a link only after delivery is confirmed. If sending fails, retry the same preview; Refresh creates a new submission ID. A user-selected Paper `.ips` incident can be projected into a crash summary. Raw logs and full incidents are not uploaded.
 
-For security issues use [private reporting](https://github.com/aindaco1/paper/blob/689f49e3ff9289c180d92f18c489352a897053e8/SECURITY.md), not the public-report button.
+For security issues use [private reporting](https://github.com/aindaco1/paper/blob/51ff2295b5da2f5411941c8a45c215daa5692643/SECURITY.md), not the public-report button.
 
 ## Presentations, capture and protected dialogs
 
@@ -27,4 +27,4 @@ Window screenshots, full-display captures and sharing apps can compose overlays 
 
 ## Source material
 
-This page follows Paper source at [`689f49e`](https://github.com/aindaco1/paper/tree/689f49e3ff9289c180d92f18c489352a897053e8). [docs/support.md](https://github.com/aindaco1/paper/blob/689f49e3ff9289c180d92f18c489352a897053e8/docs/support.md) is its maintained source. Website service details, where present, are maintained here.
+This page follows Paper source at [`51ff229`](https://github.com/aindaco1/paper/tree/51ff2295b5da2f5411941c8a45c215daa5692643). [docs/support.md](https://github.com/aindaco1/paper/blob/51ff2295b5da2f5411941c8a45c215daa5692643/docs/support.md) is its maintained source. Website service details, where present, are maintained here.

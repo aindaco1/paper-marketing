@@ -2,7 +2,7 @@
 title: Guía de uso
 description: Guía de uso de Paper, la app gratuita y de código abierto para macOS.
 lang: es
-source_commit: 689f49e3ff9289c180d92f18c489352a897053e8
+source_commit: 51ff2295b5da2f5411941c8a45c215daa5692643
 generated: true
 layout: page
 permalink: /es/guide/
@@ -14,7 +14,7 @@ nav_exclude: true
 
 Paper añade una textura de papel sobre las pantallas de tu Mac. Tus apps siguen funcionando como siempre: puedes hacer clic, escribir, desplazarte y mover ventanas a través de ella. Tus documentos quedan tal cual. El ordenador simplemente se ha puesto un poco de papel.
 
-Funciona en Mac con Apple Silicon y macOS 13 o posterior. **Gratis y de código abierto. Siempre.** Las 26 texturas incluidas vienen de [Deckle](https://github.com/YellowFoxH4XOR/deckle), cuyos colaboradores crearon el motor de texturas y el catálogo de papeles que usa Paper. Gracias, Deckle.
+Funciona en Mac con Apple Silicon y macOS 13 o posterior. **Gratis y de código abierto. Siempre.** Las 26 texturas incluidas vienen de [Deckle](https://github.com/Kelvanic/deckle), cuyos colaboradores crearon el motor de texturas y el catálogo de papeles que usa Paper. Gracias, Deckle.
 
 Para empezar, instala Paper, deja **Soft Wove** seleccionado y ajusta **Intensity** mientras miras algo que leas de verdad. El resto puede esperar hasta que lo necesites.
 
@@ -58,9 +58,15 @@ Entra en **Your paper** en los ajustes y elige una **Texture**. Soft Wove es el 
 
 **Intensity** controla cuánto se nota el papel. Bájalo para una superficie tenue o súbelo para un efecto más visible. El rango va del 5 al 45%; no hay premio por llevar el deslizador al máximo. Al volver a una textura, Paper recuerda la última intensidad que usaste con ella.
 
-**Grain** cambia el tamaño del detalle de la textura. Elige **Fine** para un detalle más pequeño, **Natural** para su escala original o **Coarse** para uno más grande. Esto no cambia la resolución de tu pantalla ni el tamaño del texto.
+**Matte finish** acerca el tinte al gris y lo hace más opaco. Así se suaviza el contraste entre el texto y la página. Prueba un 25% con Soft Wove. Si te cuesta leer la letra pequeña, baja el acabado mate o vuelve al 0%. El grano y los reflejos físicos de la pantalla siguen igual.
 
-Si Intensity y Grain no están disponibles, un estilo automático o asignado a una app está controlando esos ajustes. Selecciona una textura o aplica un estilo guardado manualmente para salir del cambio automático y ajustarlo tú.
+**Grain size** cambia el tamaño de los detalles. Elige **Fine** (½×), **Natural** (1×), **Coarse** (2×) o **Extra coarse** (4×). Prueba Extra coarse con Artist Canvas para apreciar la trama del lienzo. El texto conserva su tamaño.
+
+**Grain strength** regula cuánto se nota el grano sin cambiar el tinte. Empieza con un 100%. Prueba un 50% si buscas una textura discreta o un 150% para resaltarla. El rango va del 25 al 200%. En Evening Shade, el grano desaparece al 25%. Sube la fuerza al 100% antes de comparar tamaños.
+
+Clear Veil y los demás papeles sin grano desactivan ambos controles de grano y conservan tus ajustes para el siguiente papel. Puedes seguir usando Matte finish.
+
+Si Intensity, Matte finish y los dos controles de grano no están disponibles, un estilo automático o asignado a una app está controlando esos ajustes. Selecciona una textura o aplica un estilo guardado manualmente para salir del cambio automático y ajustarlo tú.
 
 <a id="favorites-and-saved-looks"></a>
 
@@ -68,7 +74,7 @@ Si Intensity y Grain no están disponibles, un estilo automático o asignado a u
 
 Un **favorito** es una textura que quieres encontrar rápido. Haz clic en **Favorite** junto al papel actual. Los favoritos aparecen al principio del selector de texturas y en el menú **Favorites** de la barra de menús. Vuelve a pulsar la estrella para sacar uno de la lista.
 
-Un **estilo guardado** conserva una textura junto con su intensidad y sus ajustes de grano. Puedes guardar un Soft Wove tenue como «Escribir» y un Book Cream más marcado como «Lectura nocturna».
+Un **estilo guardado** conserva una textura junto con su intensidad, el acabado mate y los ajustes de grano. Puedes guardar un Soft Wove tenue como «Escribir» y un Book Cream más marcado como «Lectura nocturna».
 
 Para crear uno, ajusta el papel a tu gusto, elige **Saved looks → Save current look…** y ponle nombre. Selecciona ese nombre en **Saved looks** para recuperarlo. Paper guarda hasta ocho estilos; guardar con un nombre que ya existe reemplaza ese estilo. **Saved looks → Remove look** permite quitar uno que ya no uses.
 
@@ -237,7 +243,7 @@ Prueba los [estudios del museo](https://github.com/aindaco1/paper/releases/downl
 
 Guarda una receta en el Mac, elige Import paper… y selecciona el archivo. Puedes seleccionar varios a la vez. Paper guarda hasta 50 papeles personalizados, con un límite de 1 MB por archivo. Si no puede importar alguno, te lo indica; los otros archivos válidos de esa selección pueden añadirse igualmente.
 
-Para probar un ejemplo, abre [Soft Linen](https://github.com/aindaco1/paper/blob/689f49e3ff9289c180d92f18c489352a897053e8/docs/examples/soft-linen.decklepaper.json) en GitHub y usa **Download raw file**. Importa en Paper el archivo `.decklepaper.json` descargado. Para quitar un papel personalizado, selecciónalo y elige **Remove imported paper**. La colección de Deckle incluida en la app sigue disponible.
+Para probar un ejemplo, abre [Soft Linen](https://github.com/aindaco1/paper/blob/51ff2295b5da2f5411941c8a45c215daa5692643/docs/examples/soft-linen.decklepaper.json) en GitHub y usa **Download raw file**. Importa en Paper el archivo `.decklepaper.json` descargado. Para quitar un papel personalizado, selecciónalo y elige **Remove imported paper**. La colección de Deckle incluida en la app sigue disponible.
 
 <a id="back-up-your-collection"></a>
 
@@ -257,10 +263,10 @@ Paper no captura lo que hay en tu pantalla y no necesita permisos de Accesibilid
 
 Las búsquedas de ciudades usan el servicio de Apple; las comprobaciones de actualizaciones, GitHub. Los informes de diagnóstico solo se envían después de que los revises y pulses **Send**. La [página de privacidad](/es/privacy/) explica esas conexiones.
 
-Si algo no se comporta como esperabas, elige **Help & diagnostics…** en los ajustes o la barra de menús, o empieza por [Ayuda](/es/help/). Cuenta qué intentabas hacer y qué ocurrió. Para informar de un problema de seguridad sensible, usa el canal privado indicado en [Seguridad](https://github.com/aindaco1/paper/blob/689f49e3ff9289c180d92f18c489352a897053e8/SECURITY.md).
+Si algo no se comporta como esperabas, elige **Help & diagnostics…** en los ajustes o la barra de menús, o empieza por [Ayuda](/es/help/). Cuenta qué intentabas hacer y qué ocurrió. Para informar de un problema de seguridad sensible, usa el canal privado indicado en [Seguridad](https://github.com/aindaco1/paper/blob/51ff2295b5da2f5411941c8a45c215daa5692643/SECURITY.md).
 
 <a id="source-material"></a>
 
 ## Material de origen
 
-Esta página sigue el código de Paper en [`689f49e`](https://github.com/aindaco1/paper/tree/689f49e3ff9289c180d92f18c489352a897053e8). Su contenido se mantiene en [docs/user-guide.md](https://github.com/aindaco1/paper/blob/689f49e3ff9289c180d92f18c489352a897053e8/docs/user-guide.md). Los detalles sobre los servicios de este sitio web se mantienen aquí.
+Esta página sigue el código de Paper en [`51ff229`](https://github.com/aindaco1/paper/tree/51ff2295b5da2f5411941c8a45c215daa5692643). Su contenido se mantiene en [docs/user-guide.md](https://github.com/aindaco1/paper/blob/51ff2295b5da2f5411941c8a45c215daa5692643/docs/user-guide.md). Los detalles sobre los servicios de este sitio web se mantienen aquí.

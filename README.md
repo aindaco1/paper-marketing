@@ -1,6 +1,6 @@
 # Paper website
 
-Marketing, user guides, and developer documentation for [Paper](https://paper-app.xyz), a free and open-source Mac app. Free forever. Built with [Deckle](https://github.com/YellowFoxH4XOR/deckle), whose renderer, catalog, and recipe model deserve the credit.
+Marketing, user guides, and developer documentation for [Paper](https://paper-app.xyz), a free and open-source Mac app. Free forever. Built with [Deckle](https://github.com/Kelvanic/deckle), whose renderer, catalog, and recipe model deserve the credit.
 
 Jekyll 4.4 + Just the Docs + Liquid/Sass + a little vanilla JavaScript, based on the existing ASCII VJ Remix marketing site. English and Spanish share templates and product data. One repository, one static build, no visitor-time API or translation service.
 
