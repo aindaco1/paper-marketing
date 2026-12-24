@@ -2,7 +2,7 @@
 title: Changelog
 description: Changelog for Paper, the free and open-source macOS paper-texture app.
 lang: en
-source_commit: 6f330d2ef4e60cd4a6a39508621d6dfc22bb68b0
+source_commit: 689f49e3ff9289c180d92f18c489352a897053e8
 generated: true
 parent: Reference
 nav_order: 1
@@ -10,7 +10,12 @@ nav_order: 1
 
 # Changelog
 
-## [1.0.4](https://github.com/aindaco1/paper/blob/6f330d2ef4e60cd4a6a39508621d6dfc22bb68b0/docs/releases/1.0.4.md) - 2026-12-21
+## [1.0.5](https://github.com/aindaco1/paper/blob/689f49e3ff9289c180d92f18c489352a897053e8/docs/releases/1.0.5.md) - 2026-12-23
+
+- Add three optional [museum studies](/docs/development/recipes/#museum-studies) for text, fine drawings and photographs. Import them together or keep just one.
+- Document how to reproduce a study from a public-domain Met reference. Test import, persistence and fine detail at both display scales.
+
+## [1.0.4](https://github.com/aindaco1/paper/blob/689f49e3ff9289c180d92f18c489352a897053e8/docs/releases/1.0.4.md) - 2026-12-21
 
 - Add guides to [using Paper](/guide/), [recipes and library backups](/docs/development/recipes/), and [the app architecture](/docs/development/architecture/).
 - Update the native tests to recognize Mission Control on macOS 27.3.
@@ -38,7 +43,7 @@ nav_order: 1
 
 ## 0.4.2 - 2026-09-25
 
-- Share the existing shared desktop package, advanced to version 0.2.0 through the pinned Dust Wave Platform dependency. Preserve existing update consent and product-specific diagnostics behavior. See the [migration record](https://github.com/aindaco1/paper/blob/6f330d2ef4e60cd4a6a39508621d6dfc22bb68b0/docs/SHARED_DESKTOP_MIGRATION.md).
+- Share the existing shared desktop package, advanced to version 0.2.0 through the pinned Dust Wave Platform dependency. Preserve existing update consent and product-specific diagnostics behavior. See the [migration record](https://github.com/aindaco1/paper/blob/689f49e3ff9289c180d92f18c489352a897053e8/docs/SHARED_DESKTOP_MIGRATION.md).
 
 ## 0.4.1
 
@@ -60,4 +65,4 @@ Selected-app mode, automatic day/night looks, display intensity overrides, atomi
 
 ## Source material
 
-This page follows Paper source at [`6f330d2`](https://github.com/aindaco1/paper/tree/6f330d2ef4e60cd4a6a39508621d6dfc22bb68b0). [CHANGELOG.md](https://github.com/aindaco1/paper/blob/6f330d2ef4e60cd4a6a39508621d6dfc22bb68b0/CHANGELOG.md) is its maintained source. Website service details, where present, are maintained here.
+This page follows Paper source at [`689f49e`](https://github.com/aindaco1/paper/tree/689f49e3ff9289c180d92f18c489352a897053e8). [CHANGELOG.md](https://github.com/aindaco1/paper/blob/689f49e3ff9289c180d92f18c489352a897053e8/CHANGELOG.md) is its maintained source. Website service details, where present, are maintained here.

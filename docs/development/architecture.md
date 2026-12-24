@@ -3,7 +3,7 @@ title: Architecture
 description: Architecture for Paper, the free and open-source macOS paper-texture
   app.
 lang: en
-source_commit: 6f330d2ef4e60cd4a6a39508621d6dfc22bb68b0
+source_commit: 689f49e3ff9289c180d92f18c489352a897053e8
 generated: true
 parent: Development
 nav_order: 2
@@ -45,7 +45,7 @@ Paper retains Deckle's pinned `TexturePreset.swift` and `TextureRenderer.swift` 
 
 The built-in catalog comes directly from Deckle. Paper places its default Soft Wove first instead of maintaining a separate subset of texture IDs. Per-display overrides change effective intensity independently of the selected look.
 
-Read [third-party notices](https://github.com/aindaco1/paper/blob/6f330d2ef4e60cd4a6a39508621d6dfc22bb68b0/THIRD_PARTY_NOTICES.md) and [the vendor manifest](https://github.com/aindaco1/paper/blob/6f330d2ef4e60cd4a6a39508621d6dfc22bb68b0/docs/vendor-sources.json) for exact revisions, hashes and retained licenses. Importing a recipe changes its local identity while preserving its rendering seed; see [recipes](/docs/development/recipes/).
+Read [third-party notices](https://github.com/aindaco1/paper/blob/689f49e3ff9289c180d92f18c489352a897053e8/THIRD_PARTY_NOTICES.md) and [the vendor manifest](https://github.com/aindaco1/paper/blob/689f49e3ff9289c180d92f18c489352a897053e8/docs/vendor-sources.json) for exact revisions, hashes and retained licenses. Importing a recipe changes its local identity while preserving its rendering seed; see [recipes](/docs/development/recipes/).
 
 ## System behavior
 
@@ -61,7 +61,7 @@ Settings use the `xyz.dustwave.paper` preferences domain. The paper collection s
 
 Desk profiles, app assignments, shortcut bindings and other device-specific settings are local. Library exports include custom papers, favorites and saved looks, not every preference.
 
-The pinned Dust Wave Platform desktop package supplies Sparkle update integration and reviewed diagnostics mechanics. Paper retains its own report schema and submission destination. There is no speech or AI runtime in the app. See [privacy](/privacy/), [desktop integration](https://github.com/aindaco1/paper/blob/6f330d2ef4e60cd4a6a39508621d6dfc22bb68b0/docs/SHARED_DESKTOP_MIGRATION.md), and [release workflow](/docs/operations/releasing/).
+The pinned Dust Wave Platform desktop package supplies Sparkle update integration and reviewed diagnostics mechanics. Paper retains its own report schema and submission destination. There is no speech or AI runtime in the app. See [privacy](/privacy/), [desktop integration](https://github.com/aindaco1/paper/blob/689f49e3ff9289c180d92f18c489352a897053e8/docs/SHARED_DESKTOP_MIGRATION.md), and [release workflow](/docs/operations/releasing/).
 
 ## Changing the code
 
@@ -69,4 +69,4 @@ Keep new policy testable in `PaperCore` and Apple APIs in narrow adapters. Reuse
 
 ## Source material
 
-This page follows Paper source at [`6f330d2`](https://github.com/aindaco1/paper/tree/6f330d2ef4e60cd4a6a39508621d6dfc22bb68b0). [docs/architecture.md](https://github.com/aindaco1/paper/blob/6f330d2ef4e60cd4a6a39508621d6dfc22bb68b0/docs/architecture.md) is its maintained source. Website service details, where present, are maintained here.
+This page follows Paper source at [`689f49e`](https://github.com/aindaco1/paper/tree/689f49e3ff9289c180d92f18c489352a897053e8). [docs/architecture.md](https://github.com/aindaco1/paper/blob/689f49e3ff9289c180d92f18c489352a897053e8/docs/architecture.md) is its maintained source. Website service details, where present, are maintained here.

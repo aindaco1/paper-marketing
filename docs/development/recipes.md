@@ -3,7 +3,7 @@ title: Recipes and backups
 description: Recipes and backups for Paper, the free and open-source macOS paper-texture
   app.
 lang: en
-source_commit: 6f330d2ef4e60cd4a6a39508621d6dfc22bb68b0
+source_commit: 689f49e3ff9289c180d92f18c489352a897053e8
 generated: true
 parent: Development
 nav_order: 3
@@ -15,13 +15,13 @@ Paper imports Deckle-compatible JSON recipes, including files ending in `.deckle
 
 ## Import an example
 
-Save [Soft Linen](https://github.com/aindaco1/paper/blob/6f330d2ef4e60cd4a6a39508621d6dfc22bb68b0/docs/examples/soft-linen.decklepaper.json) and choose **Import paper…** in Paper. You can select more than one file. Invalid files report an error while valid files still import.
+Save [Soft Linen](https://github.com/aindaco1/paper/blob/689f49e3ff9289c180d92f18c489352a897053e8/docs/examples/soft-linen.decklepaper.json) and choose **Import paper…** in Paper. You can select more than one file. Invalid files report an error while valid files still import.
 
 Each file is limited to 1 MiB (1,048,576 bytes), and Paper stores up to 50 custom papers. Each imported recipe receives a fresh local ID while keeping its rendering seed. Importing a recipe twice is different from reimporting an unchanged library backup.
 
 ## Recipe fields
 
-The canonical model and conversion are in [`CustomPaper.swift`](https://github.com/aindaco1/paper/blob/6f330d2ef4e60cd4a6a39508621d6dfc22bb68b0/Sources/Paper/Vendor/Deckle/CustomPaper.swift), extracted from the pinned Deckle source. Prefer that implementation when extending a recipe rather than inventing a second schema.
+The canonical model and conversion are in [`CustomPaper.swift`](https://github.com/aindaco1/paper/blob/689f49e3ff9289c180d92f18c489352a897053e8/Sources/Paper/Vendor/Deckle/CustomPaper.swift), extracted from the pinned Deckle source. Prefer that implementation when extending a recipe rather than inventing a second schema.
 
 | Field | Meaning |
 | --- | --- |
@@ -42,12 +42,32 @@ Paper exposes import/removal controls, not a recipe editor or online gallery.
 
 **Export library…** produces a versioned JSON backup of custom recipes, favorites and up to eight saved looks. **Import library…** merges that snapshot with the current collection. It remaps conflicting recipe/look IDs together and does not duplicate unchanged reimports. Invalid or over-capacity merges make no changes.
 
-A backup has the same 1 MiB size limit. It does not include the selected city, app rules, display identities, desk profiles, shortcut bindings, or every other setting. See [`PaperArchive.swift`](https://github.com/aindaco1/paper/blob/6f330d2ef4e60cd4a6a39508621d6dfc22bb68b0/Sources/Paper/PaperArchive.swift) and its tests for the exact merge behavior.
+A backup has the same 1 MiB size limit. It does not include the selected city, app rules, display identities, desk profiles, shortcut bindings, or every other setting. See [`PaperArchive.swift`](https://github.com/aindaco1/paper/blob/689f49e3ff9289c180d92f18c489352a897053e8/Sources/Paper/PaperArchive.swift) and its tests for the exact merge behavior.
 
 ## Credit
 
-Deckle's contributors built the recipe model, preset conversion and texture renderer used here. Paper retains their MIT notices and records the exact source in [the vendor manifest](https://github.com/aindaco1/paper/blob/6f330d2ef4e60cd4a6a39508621d6dfc22bb68b0/docs/vendor-sources.json). See [all third-party notices](https://github.com/aindaco1/paper/blob/6f330d2ef4e60cd4a6a39508621d6dfc22bb68b0/THIRD_PARTY_NOTICES.md).
+Deckle's contributors built the recipe model, preset conversion and texture renderer used here. Paper retains their MIT notices and records the exact source in [the vendor manifest](https://github.com/aindaco1/paper/blob/689f49e3ff9289c180d92f18c489352a897053e8/docs/vendor-sources.json). See [all third-party notices](https://github.com/aindaco1/paper/blob/689f49e3ff9289c180d92f18c489352a897053e8/THIRD_PARTY_NOTICES.md).
+
+## Museum studies
+
+Import any of these optional Spectral+ recipes using **Import paper…**.
+Try 20–35% intensity over text, fine drawing or monochrome photographs.
+
+- [Kanagawa Fibre](https://github.com/aindaco1/paper/blob/689f49e3ff9289c180d92f18c489352a897053e8/docs/examples/met-45434.decklepaper.json) draws on the light edges of [Hokusai's woodblock print](https://www.metmuseum.org/art/collection/search/45434).
+- [Copperplate](https://github.com/aindaco1/paper/blob/689f49e3ff9289c180d92f18c489352a897053e8/docs/examples/met-336228.decklepaper.json) uses [Dürer's Melencolia I](https://www.metmuseum.org/art/collection/search/336228) as a fine-line reference.
+- [Silver Street](https://github.com/aindaco1/paper/blob/689f49e3ff9289c180d92f18c489352a897053e8/docs/examples/met-631027.decklepaper.json) takes its warmer tone from the [street photograph](https://www.metmuseum.org/art/collection/search/631027).
+
+The Met marks each image public domain. The recipes contain parameters and a
+fixed seed only. A bright, low-variance edge in a digitization can include
+mounting or scanner tone. These are visual interpretations.
+
+To reproduce a study, save its public [Met API](https://metmuseum.github.io/)
+object record and corresponding primaryImageSmall locally. For example,
+run `swift script/study_papers.swift 45434.json 45434.jpg` and save standard
+output as a .decklepaper.json file. The tool checks the public-domain flag
+and measures the color, variance and directional detail of a light patch.
+Deckle renders the grain procedurally. No museum image is bundled.
 
 ## Source material
 
-This page follows Paper source at [`6f330d2`](https://github.com/aindaco1/paper/tree/6f330d2ef4e60cd4a6a39508621d6dfc22bb68b0). [docs/recipes.md](https://github.com/aindaco1/paper/blob/6f330d2ef4e60cd4a6a39508621d6dfc22bb68b0/docs/recipes.md) is its maintained source. Website service details, where present, are maintained here.
+This page follows Paper source at [`689f49e`](https://github.com/aindaco1/paper/tree/689f49e3ff9289c180d92f18c489352a897053e8). [docs/recipes.md](https://github.com/aindaco1/paper/blob/689f49e3ff9289c180d92f18c489352a897053e8/docs/recipes.md) is its maintained source. Website service details, where present, are maintained here.

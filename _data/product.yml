@@ -2,12 +2,13 @@
 name: Paper
 repository: https://github.com/aindaco1/paper
 latest_release:
-  version: 1.0.4
-  tag: v1.0.4
-  published_at: '2026-12-21T17:44:02Z'
-  url: https://github.com/aindaco1/paper/releases/tag/v1.0.4
-  download: https://github.com/aindaco1/paper/releases/download/v1.0.4/Paper-1.0.4-arm64.dmg
-  source: https://github.com/aindaco1/paper/releases/download/v1.0.4/Paper-1.0.4-source.zip
+  version: 1.0.5
+  tag: v1.0.5
+  published_at: '2026-12-24T03:18:45Z'
+  url: https://github.com/aindaco1/paper/releases/tag/v1.0.5
+  download: https://github.com/aindaco1/paper/releases/download/v1.0.5/Paper-1.0.5-arm64.dmg
+  source: https://github.com/aindaco1/paper/releases/download/v1.0.5/Paper-1.0.5-source.zip
+  studies: https://github.com/aindaco1/paper/releases/download/v1.0.5/Paper-Museum-Studies.zip
 requirements:
   macos: 13+
   architecture: Apple Silicon
@@ -17,4 +18,4 @@ app_icon:
 deckle:
   url: https://github.com/YellowFoxH4XOR/deckle
   commit: cb4eb09dc117bb046c3ca83b782c5a9ed53dfd91
-docs_source_commit: 6f330d2ef4e60cd4a6a39508621d6dfc22bb68b0
+docs_source_commit: 689f49e3ff9289c180d92f18c489352a897053e8

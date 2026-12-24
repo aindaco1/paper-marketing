@@ -74,6 +74,8 @@
     "workflow_title": "Tu escritorio. Tus manías.",
     "workflow_body": "Dale a cada pantalla su propia intensidad. Asigna un aspecto a una app, importa una receta de Deckle o usa Atajos para incorporar Paper a tu rutina. Vive en la barra de menús y deja pasar tus clics.",
     "workflow_link": "Conoce los controles",
+    "studies": "Prueba Kanagawa Fibre con un texto, Copperplate con un dibujo o Silver Street con una foto. Descomprime las recetas, elige Import paper… y selecciona los tres archivos a la vez.",
+    "studies_link": "Descargar las tres recetas (ZIP)",
     "workflow_note": "También tienes una franja de lectura, una luz cálida y configuraciones de escritorio guardadas, por si te vienen bien.",
     "faq_label": "04 / UNAS PREGUNTAS RAZONABLES",
     "faq_title": "Antes de ponerle papel al ordenador.",
@@ -108,6 +110,7 @@
     "support_body": "Si te apetece apoyar a Dust Wave, gracias. Las aportaciones son opcionales. Todo el mundo recibe la misma app gratuita.",
     "bottom_title": "Venga. Vamos a ponerle un poco de papel.",
     "release_summaries": {
+      "v1.0.5": "Tres recetas nuevas se inspiran en una xilografía, un grabado y una fotografía del Met.",
       "v1.0.4": "Las nuevas guías explican cómo guardar un aspecto, importar una textura y averiguar por qué Paper está en pausa.",
       "v1.0.3": "La textura sigue visible al mostrar el Dock o usar Command-Tab. Se oculta durante Mission Control y vuelve al salir."
     }

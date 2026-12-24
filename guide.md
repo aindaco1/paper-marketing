@@ -2,7 +2,7 @@
 title: User guide
 description: User guide for Paper, the free and open-source macOS paper-texture app.
 lang: en
-source_commit: 6f330d2ef4e60cd4a6a39508621d6dfc22bb68b0
+source_commit: 689f49e3ff9289c180d92f18c489352a897053e8
 generated: true
 layout: page
 permalink: "/guide/"
@@ -184,11 +184,13 @@ These actions use the same controls as the app. Selecting a texture or look ends
 
 ### Import a texture recipe
 
+Try the [museum studies](https://github.com/aindaco1/paper/releases/download/v1.0.5/Paper-Museum-Studies.zip). Unzip the download and choose **Import paper…** once. Select all three JSON files together. Start at 20–35% intensity and try Kanagawa Fibre for reading, Copperplate for fine drawing or Silver Street for photography. Each import adds a new copy.
+
 **Import paper…** in Your paper accepts Deckle-compatible JSON recipes, including files ending in `.decklepaper.json`. Think of a recipe as the instructions for drawing a texture. You don't need to read or edit the file to use one, and a photo or wallpaper image won't work in its place.
 
 Save a recipe to your Mac, choose Import paper…, and select the file. You can select several at once. Paper keeps up to 50 custom papers, with a 1 MB limit per file. If one file can't be imported, Paper reports it; other valid files in that selection can still be added.
 
-To try an example, open [Soft Linen](https://github.com/aindaco1/paper/blob/6f330d2ef4e60cd4a6a39508621d6dfc22bb68b0/docs/examples/soft-linen.decklepaper.json) on GitHub and use **Download raw file**. Import the downloaded `.decklepaper.json` file into Paper. To remove a custom paper, select it and choose **Remove imported paper**. The built-in Deckle collection stays available.
+To try an example, open [Soft Linen](https://github.com/aindaco1/paper/blob/689f49e3ff9289c180d92f18c489352a897053e8/docs/examples/soft-linen.decklepaper.json) on GitHub and use **Download raw file**. Import the downloaded `.decklepaper.json` file into Paper. To remove a custom paper, select it and choose **Remove imported paper**. The built-in Deckle collection stays available.
 
 ### Back up your collection
 
@@ -204,8 +206,8 @@ Paper doesn't capture what's on your screen, and it doesn't need Accessibility, 
 
 City searches use Apple's service, update checks use GitHub, and diagnostic reports are only sent after you review them and choose **Send**. The [privacy page](/privacy/) explains those connections.
 
-If something isn't behaving, choose **Help & diagnostics…** from Settings or the menu bar, or start with [Get help](/help/). Include what you were trying to do and what happened instead. For sensitive security reports, use the private channel in [Security](https://github.com/aindaco1/paper/blob/6f330d2ef4e60cd4a6a39508621d6dfc22bb68b0/SECURITY.md).
+If something isn't behaving, choose **Help & diagnostics…** from Settings or the menu bar, or start with [Get help](/help/). Include what you were trying to do and what happened instead. For sensitive security reports, use the private channel in [Security](https://github.com/aindaco1/paper/blob/689f49e3ff9289c180d92f18c489352a897053e8/SECURITY.md).
 
 ## Source material
 
-This page follows Paper source at [`6f330d2`](https://github.com/aindaco1/paper/tree/6f330d2ef4e60cd4a6a39508621d6dfc22bb68b0). [docs/user-guide.md](https://github.com/aindaco1/paper/blob/6f330d2ef4e60cd4a6a39508621d6dfc22bb68b0/docs/user-guide.md) is its maintained source. Website service details, where present, are maintained here.
+This page follows Paper source at [`689f49e`](https://github.com/aindaco1/paper/tree/689f49e3ff9289c180d92f18c489352a897053e8). [docs/user-guide.md](https://github.com/aindaco1/paper/blob/689f49e3ff9289c180d92f18c489352a897053e8/docs/user-guide.md) is its maintained source. Website service details, where present, are maintained here.

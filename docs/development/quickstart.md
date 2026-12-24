@@ -2,7 +2,7 @@
 title: Quickstart
 description: Quickstart for Paper, the free and open-source macOS paper-texture app.
 lang: en
-source_commit: 6f330d2ef4e60cd4a6a39508621d6dfc22bb68b0
+source_commit: 689f49e3ff9289c180d92f18c489352a897053e8
 generated: true
 parent: Development
 nav_order: 1
@@ -32,10 +32,10 @@ Submit clear reproduction steps and relevant checks. Use synthetic reports/media
 
 ## Match the CI toolchain
 
-The [app's CI workflow](https://github.com/aindaco1/paper/blob/6f330d2ef4e60cd4a6a39508621d6dfc22bb68b0/.github/workflows/ci.yml) pins Node **24.22.1** on the **xcode-27** runner. Use that Node patch release when reproducing CI locally. Node is used by development checks; it is not bundled with Paper.
+The [app's CI workflow](https://github.com/aindaco1/paper/blob/689f49e3ff9289c180d92f18c489352a897053e8/.github/workflows/ci.yml) pins Node **24.22.1** on the **xcode-27** runner. Use that Node patch release when reproducing CI locally. Node is used by development checks; it is not bundled with Paper.
 
 The workflow also runs the tracked-secret scan and Python native-display oracle tests. Consult the pinned workflow for the complete check sequence. A passing CI build does not establish real-display behavior, notarization or installed-update acceptance.
 
 ## Source material
 
-This page follows Paper source at [`6f330d2`](https://github.com/aindaco1/paper/tree/6f330d2ef4e60cd4a6a39508621d6dfc22bb68b0). [CONTRIBUTING.md](https://github.com/aindaco1/paper/blob/6f330d2ef4e60cd4a6a39508621d6dfc22bb68b0/CONTRIBUTING.md) is its maintained source. Website service details, where present, are maintained here.
+This page follows Paper source at [`689f49e`](https://github.com/aindaco1/paper/tree/689f49e3ff9289c180d92f18c489352a897053e8). [CONTRIBUTING.md](https://github.com/aindaco1/paper/blob/689f49e3ff9289c180d92f18c489352a897053e8/CONTRIBUTING.md) is its maintained source. Website service details, where present, are maintained here.
